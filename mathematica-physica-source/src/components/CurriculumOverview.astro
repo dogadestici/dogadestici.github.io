@@ -1,0 +1,41 @@
+---
+import { getCollection } from 'astro:content';
+import { curriculumGroups } from '../data/curriculum-groups';
+import { interfaceText } from '../data/i18n';
+
+interface Props { locale: 'tr' | 'en' }
+const { locale } = Astro.props;
+const copy = interfaceText[locale];
+const prefix = Astro.locals.starlightRoute.locale === 'en' ? '/en' : '';
+const topics = await getCollection('docs', ({ data }) => data.contentType === 'topic' && Boolean(data.topicId));
+---
+
+<div class="curriculum-groups" id="groups">
+	<div class="reading-resume" data-reading-resume data-locale={locale} hidden></div>
+	{curriculumGroups.map((group) => {
+		const groupTopics = topics
+			.filter((topic) => topic.data.groupCode === group.code)
+			.sort((a, b) => (a.data.topicId ?? '').localeCompare(b.data.topicId ?? '', 'en'));
+		return (
+			<details class="curriculum-group">
+				<summary>
+					<span class="group-code">{group.code}</span>
+					<span class="group-name">{group.name[locale]}</span>
+					<span class="group-count">{groupTopics.length} {copy.groupCount}</span>
+				</summary>
+				<p class="group-scope">{group.scope[locale]}</p>
+				<ul class="curriculum-topic-list">
+					{groupTopics.map((topic) => (
+						<li>
+							<a href={`${prefix}/${topic.id.replace(/\.(md|mdx)$/, '').toLowerCase()}/`}>
+								<span class="topic-list-id">{topic.data.topicId}</span>
+								<span>{topic.data.title.replace(`${topic.data.topicId} — `, '')}</span>
+							</a>
+							<span class="topic-list-status">{copy.plannedContent}</span>
+						</li>
+					))}
+				</ul>
+			</details>
+		);
+	})}
+</div>

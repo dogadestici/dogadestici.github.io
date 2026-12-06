@@ -1,0 +1,43 @@
+---
+import { interfaceText } from '../data/i18n';
+
+const locale = Astro.locals.starlightRoute.locale === 'en' ? 'en' : 'tr';
+const copy = interfaceText[locale];
+---
+
+<button
+	type="button"
+	class="focus-toggle"
+	aria-label={copy.focusMode}
+	aria-pressed="false"
+	data-enable-label={copy.focusMode}
+	data-disable-label={copy.exitFocusMode}
+>
+	<span class="focus-toggle-label">{locale === 'en' ? 'Focus' : 'Odak'}</span>
+</button>
+
+<script>
+	const storageKey = 'mathematica-physica-focus';
+	const updateFocusButtons = (active: boolean) => {
+		document.querySelectorAll<HTMLButtonElement>('.focus-toggle').forEach((button) => {
+			button.setAttribute('aria-pressed', String(active));
+			button.setAttribute('aria-label', active ? button.dataset.disableLabel ?? '' : button.dataset.enableLabel ?? '');
+		});
+	};
+	const applyFocusMode = (active: boolean) => {
+		const root = document.documentElement;
+		if (active) root.dataset.focusMode = 'true';
+		else delete root.dataset.focusMode;
+		try { localStorage.setItem(storageKey, String(active)); }
+		catch { /* The selected mode still applies for this page view. */ }
+		updateFocusButtons(active);
+	};
+
+	// Buttons use a shared class so the same handler works in the desktop header and mobile layout.
+	document.querySelectorAll<HTMLButtonElement>('.focus-toggle').forEach((button) => {
+		button.addEventListener('click', () => {
+			applyFocusMode(document.documentElement.dataset.focusMode !== 'true');
+		});
+	});
+	updateFocusButtons(document.documentElement.dataset.focusMode === 'true');
+</script>

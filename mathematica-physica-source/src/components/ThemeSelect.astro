@@ -1,0 +1,54 @@
+---
+import Select from '@astrojs/starlight/components/Select.astro';
+import { interfaceText } from '../data/i18n';
+
+const locale = Astro.locals.starlightRoute.locale === 'en' ? 'en' : 'tr';
+const copy = interfaceText[locale];
+const themes = ['white', 'warm', 'cool', 'black', 'matte'] as const;
+---
+
+<starlight-theme-select>
+	<Select
+		label={copy.themeSelect}
+		icon="sun"
+		width={locale === 'en' ? '9.25em' : '8.5em'}
+		options={themes.map((theme) => ({
+			label: copy.themes[theme],
+			value: theme,
+			selected: theme === 'white',
+		}))}
+	/>
+</starlight-theme-select>
+
+<script>
+	const themes = ['white', 'warm', 'cool', 'black', 'matte'] as const;
+	type ReadingTheme = (typeof themes)[number];
+	const storageKey = 'mathematica-physica-theme';
+	const parseTheme = (value: string | null): ReadingTheme =>
+		themes.includes(value as ReadingTheme) ? (value as ReadingTheme) : 'white';
+	const loadTheme = () => {
+		try { return parseTheme(localStorage.getItem(storageKey)); }
+		catch { return 'white'; }
+	};
+	const applyTheme = (theme: ReadingTheme) => {
+		const root = document.documentElement;
+		root.dataset.readingTheme = theme;
+		root.dataset.theme = theme === 'black' || theme === 'matte' ? 'dark' : 'light';
+		try { localStorage.setItem(storageKey, theme); }
+		catch { /* The selected theme still applies for this page view. */ }
+		document.querySelectorAll<HTMLSelectElement>('starlight-theme-select select').forEach((select) => {
+			select.value = theme;
+		});
+	};
+
+	class MathematicaPhysicaThemeSelect extends HTMLElement {
+		constructor() {
+			super();
+			const select = this.querySelector('select');
+			if (!select) return;
+			select.value = loadTheme();
+			select.addEventListener('change', () => applyTheme(parseTheme(select.value)));
+		}
+	}
+	customElements.define('starlight-theme-select', MathematicaPhysicaThemeSelect);
+</script>

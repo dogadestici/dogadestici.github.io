@@ -1,0 +1,28 @@
+{
+	"$schema": "./node_modules/wrangler/config-schema.json",
+	"name": "mathematica-physica",
+	"main": "./src/worker.ts",
+	"compatibility_date": "2026-12-06",
+	"workers_dev": true,
+	"preview_urls": false,
+	"assets": {
+		"directory": "./dist",
+		"binding": "ASSETS",
+		"run_worker_first": true
+	},
+	"vars": {
+		"APP_ENV": "production"
+	},
+	"env": {
+		"local": {
+			"name": "mathematica-physica-local",
+			"workers_dev": false,
+			"vars": {
+				"APP_ENV": "local"
+			}
+		}
+	},
+	"observability": {
+		"enabled": false
+	}
+}

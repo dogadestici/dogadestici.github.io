@@ -1,0 +1,59 @@
+---
+import LanguageSelect from '@astrojs/starlight/components/LanguageSelect.astro';
+import Search from '@astrojs/starlight/components/Search.astro';
+import SiteTitle from '@astrojs/starlight/components/SiteTitle.astro';
+import SocialIcons from '@astrojs/starlight/components/SocialIcons.astro';
+import ThemeSelect from './ThemeSelect.astro';
+import FocusToggle from './FocusToggle.astro';
+---
+
+<div class="site-header">
+	<div class="title-wrapper"><SiteTitle /></div>
+	<div class="search-area">
+		<Search />
+	</div>
+	<div class="right-group">
+		<div class="social-icons"><SocialIcons /></div>
+		<FocusToggle />
+		<div class="desktop-preferences"><ThemeSelect /><LanguageSelect /></div>
+	</div>
+</div>
+
+<script>
+	import { initReadingTools } from '../scripts/reading-tools';
+
+	void initReadingTools();
+	document.addEventListener('astro:page-load', () => { void initReadingTools(); });
+</script>
+
+<style>
+	@layer starlight.core {
+		.site-header {
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+			gap: var(--sl-nav-gap);
+			height: 100%;
+		}
+		.title-wrapper { min-width: 0; overflow: clip; }
+		.search-area { flex: 1; min-width: 0; }
+		.right-group, .desktop-preferences {
+			display: flex;
+			align-items: center;
+			gap: 0.75rem;
+		}
+		.social-icons { display: none; }
+		.desktop-preferences { display: none; }
+		@media (max-width: 24rem) {
+			.title-wrapper :global(.site-title) { font-size: 0.95rem; }
+		}
+		@media (min-width: 50rem) {
+			.site-header {
+				display: grid;
+				grid-template-columns: minmax(12rem, 1fr) minmax(12rem, 2fr) auto;
+			}
+			.desktop-preferences { display: flex; gap: 0.5rem; }
+			.social-icons { display: flex; }
+		}
+	}
+</style>

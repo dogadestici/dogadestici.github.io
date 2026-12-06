@@ -1,0 +1,173 @@
+---
+import { getCollection } from 'astro:content';
+import research from '../data/research.json';
+
+interface Props {
+	mode: 'sources' | 'timeline' | 'people' | 'concepts';
+}
+
+const { mode } = Astro.props;
+const prefix = Astro.locals.starlightRoute.locale === 'en' ? '/en' : '';
+const topicEntries = await getCollection('docs', ({ data }) => data.contentType === 'topic' && Boolean(data.topicId));
+const topicPaths = new Map(topicEntries.map((entry) => [
+	entry.data.topicId!,
+	`${prefix}/${entry.id.replace(/\.(md|mdx)$/i, '').toLowerCase()}/`,
+]));
+const references = research.references;
+const people = research.people;
+const timeline = [...research.timeline].sort((a, b) => a.date.localeCompare(b.date));
+const concepts = research.concepts;
+const referenceById = new Map(references.map((record) => [record.id, record]));
+const personById = new Map(people.map((record) => [record.id, record]));
+const topicById = new Map(topicEntries.map((entry) => [entry.data.topicId!, entry.data.title]));
+const timelinePersonIds = [...new Set(timeline.flatMap((event) => event.personIds))];
+const timelineTopicIds = [...new Set(timeline.flatMap((event) => event.topicIds))];
+
+function topicHref(topicId: string) {
+	return topicPaths.get(topicId) ?? `${prefix}/library/#groups`;
+}
+
+function referenceHref(referenceId: string) {
+	return `${prefix}/sources/#${referenceId}`;
+}
+
+function personHref(personId: string) {
+	return `${prefix}/people/#${personId}`;
+}
+
+function renderTopics(topicIds: string[] = []) {
+	return topicIds.map((topicId) => ({ id: topicId, href: topicHref(topicId) }));
+}
+
+function renderReferences(referenceIds: string[] = []) {
+	return referenceIds.map((referenceId) => ({ id: referenceId, title: referenceById.get(referenceId)?.title ?? referenceId, href: referenceHref(referenceId) }));
+}
+
+function renderPeople(personIds: string[] = []) {
+	return personIds.map((personId) => ({ id: personId, name: personById.get(personId)?.name ?? personId, href: personHref(personId) }));
+}
+---
+
+{mode === 'sources' && (
+	<section class="research-directory" aria-labelledby="source-directory-title">
+		<h2 id="source-directory-title">Seçilmiş kaynak kayıtları</h2>
+		<p>Bu başlangıç dizini örnek bir kaynak kümesidir; 100 konunun tamamı için kaynakça değildir. Dış bağlantı, kaynağın açık erişimli olduğu anlamına gelmez.</p>
+		<ol class="research-record-list">
+			{references.map((reference) => (
+				<li id={reference.id} class="research-record">
+					<h3>{reference.title}</h3>
+					<p>{reference.authors.join(', ')} · {reference.year} · {reference.kind === 'primary' ? 'Birincil yayın kaydı' : 'Tarihsel biyografi'}</p>
+					<p>{reference.publication}</p>
+					<p>{reference.note}</p>
+					<ul>
+						<li><a href={reference.url}>{reference.urlLabel}</a></li>
+						{reference.doi && <li><a href={`https://doi.org/${reference.doi}`}>DOI: {reference.doi}</a></li>}
+						{renderPeople(reference.personIds).map((person) => <li><a href={person.href}>{person.name}</a></li>)}
+						{renderTopics(reference.topicIds).map((topic) => <li><a href={topic.href}>{topic.id} konu sayfası</a></li>)}
+					</ul>
+					<p class="research-verified">Bibliyografik kayıt gözden geçirme tarihi: {reference.verifiedAt}. Dış kaynağın erişim koşulları sağlayıcısına bağlıdır.</p>
+				</li>
+			))}
+		</ol>
+	</section>
+)}
+
+{mode === 'timeline' && (
+	<section class="research-directory" aria-labelledby="timeline-title">
+		<h2 id="timeline-title">Kaynaklı örnek kronoloji</h2>
+		<p>Yalnızca kaynakla desteklenen başlangıç olayları yer alıyor. Kapsam henüz 0.01 konusunun tarih çizelgesinin tamamı değildir.</p>
+		<div class="timeline-filters">
+			<label for="timeline-person-filter">Araştırmacıya göre filtrele</label>
+			<select id="timeline-person-filter">
+				<option value="all">Tüm araştırmacılar</option>
+				{timelinePersonIds.map((id) => <option value={id}>{personById.get(id)?.name ?? id}</option>)}
+			</select>
+			<label for="timeline-topic-filter">Konuya göre filtrele</label>
+			<select id="timeline-topic-filter">
+				<option value="all">Tüm konular</option>
+				{timelineTopicIds.map((id) => <option value={id}>{id} — {topicById.get(id) ?? id}</option>)}
+			</select>
+			<p id="timeline-filter-status" aria-live="polite"></p>
+		</div>
+		<ol class="research-record-list timeline-list">
+			{timeline.map((event) => (
+				<li id={event.id} class="research-record" data-timeline-event data-person-ids={event.personIds.join(' ')} data-topic-ids={event.topicIds.join(' ')}>
+					<p class="timeline-date"><time datetime={event.date}>{event.date}</time>{event.precision === 'year' ? ' (yıl kesinliği)' : ''}</p>
+					<h3>{event.title}</h3>
+					<p>{event.description}</p>
+					<ul>
+						{renderPeople(event.personIds).map((person) => <li><a href={person.href}>{person.name}</a></li>)}
+						{renderTopics(event.topicIds).map((topic) => <li><a href={topic.href}>{topic.id} konu sayfası</a></li>)}
+						{renderReferences(event.referenceIds).map((reference) => <li><a href={reference.href}>Kaynak: {reference.title}</a></li>)}
+					</ul>
+				</li>
+			))}
+		</ol>
+	</section>
+)}
+
+{mode === 'people' && (
+	<section class="research-directory" aria-labelledby="people-title">
+		<h2 id="people-title">Bağlantılı araştırmacılar</h2>
+		<p>Bu kısmi tarihsel dizin yalnızca burada listelenen kaynaklarla desteklenen çalışma alanlarını gösterir. Güncel kurum veya unvan iddiası içermez.</p>
+		<ul class="research-record-list people-list">
+			{people.map((person) => (
+				<li id={person.id} class="research-record">
+					<h3>{person.name}</h3>
+					<p>{person.field}</p>
+					<h4>İlgili konular</h4>
+					<ul>{renderTopics(person.topicIds).map((topic) => <li><a href={topic.href}>{topic.id} konu sayfası</a></li>)}</ul>
+					<h4>Kaynaklar</h4>
+					<ul>{renderReferences(person.referenceIds).map((reference) => <li><a href={reference.href}>{reference.title}</a></li>)}</ul>
+				</li>
+			))}
+		</ul>
+	</section>
+)}
+
+{mode === 'timeline' && (
+	<script>
+		const personFilter = document.querySelector<HTMLSelectElement>('#timeline-person-filter');
+		const topicFilter = document.querySelector<HTMLSelectElement>('#timeline-topic-filter');
+		const filterStatus = document.querySelector<HTMLElement>('#timeline-filter-status');
+		const timelineEvents = [...document.querySelectorAll<HTMLElement>('[data-timeline-event]')];
+
+		function updateTimeline() {
+			const personId = personFilter?.value ?? 'all';
+			const topicId = topicFilter?.value ?? 'all';
+			let visibleCount = 0;
+			for (const event of timelineEvents) {
+				const people = event.dataset.personIds?.split(' ') ?? [];
+				const topics = event.dataset.topicIds?.split(' ') ?? [];
+				const visible = (personId === 'all' || people.includes(personId)) && (topicId === 'all' || topics.includes(topicId));
+				event.hidden = !visible;
+				if (visible) visibleCount++;
+			}
+			if (filterStatus) filterStatus.textContent = `${visibleCount} olay gösteriliyor.`;
+		}
+
+		personFilter?.addEventListener('change', updateTimeline);
+		topicFilter?.addEventListener('change', updateTimeline);
+		updateTimeline();
+	</script>
+)}
+
+{mode === 'concepts' && (
+	<section class="research-directory" aria-labelledby="concepts-title">
+		<h2 id="concepts-title">Kavram bağlantıları ve arama terimleri</h2>
+		<p>Kayıtlar terim eşleştirmesi ve gezinme içindir. Tanım veya formül henüz araştırılmış içerik sayılmaz.</p>
+		<ul class="research-record-list concepts-list">
+			{concepts.map((concept) => (
+				<li id={concept.id} class="research-record">
+					<h3>{concept.label} <span class="concept-english">{concept.english}</span></h3>
+					<p><strong>Arama terimleri:</strong> {concept.aliases.join(' · ')}</p>
+					<p>Tanım ve kaynaklandırma bekliyor.</p>
+					{concept.topicIds.length ? (
+						<ul>{renderTopics(concept.topicIds).map((topic) => <li><a href={topic.href}>{topic.id} konu sayfası</a></li>)}</ul>
+					) : <p>İlgili konu eşleştirmesi bekliyor.</p>}
+					{concept.referenceIds.length > 0 && <ul>{renderReferences(concept.referenceIds).map((reference) => <li><a href={reference.href}>Kaynak: {reference.title}</a></li>)}</ul>}
+				</li>
+			))}
+		</ul>
+	</section>
+)}

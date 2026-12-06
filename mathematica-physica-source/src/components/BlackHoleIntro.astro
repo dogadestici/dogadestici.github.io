@@ -1,0 +1,255 @@
+---
+interface Props {
+	eyebrow: string;
+	lead: string;
+	enterLabel: string;
+	skipLabel: string;
+}
+
+const { eyebrow, lead, enterLabel, skipLabel } = Astro.props;
+const base = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
+---
+
+<section class="black-hole-intro" aria-labelledby="black-hole-title">
+	<div class="black-hole-scene" aria-hidden="true">
+		<svg viewBox="0 0 1200 720" preserveAspectRatio="xMidYMid slice" focusable="false">
+			<defs>
+				<radialGradient id="space-depth" cx="68%" cy="48%" r="70%">
+					<stop offset="0" stop-color="#172333" />
+					<stop offset="0.48" stop-color="#090e18" />
+					<stop offset="1" stop-color="#03050a" />
+				</radialGradient>
+				<radialGradient id="black-hole-core">
+					<stop offset="0.76" stop-color="#000105" />
+					<stop offset="0.91" stop-color="#010208" />
+					<stop offset="1" stop-color="#0a111b" />
+				</radialGradient>
+				<linearGradient id="accretion-color" x1="0" y1="0" x2="1" y2="0">
+					<stop offset="0" stop-color="#627eaa" />
+					<stop offset="0.23" stop-color="#a8d6ec" />
+					<stop offset="0.45" stop-color="#fff1cc" />
+					<stop offset="0.61" stop-color="#f8a76b" />
+					<stop offset="0.82" stop-color="#bd7391" />
+					<stop offset="1" stop-color="#536a92" />
+				</linearGradient>
+				<linearGradient id="photon-color" x1="0" y1="0" x2="1" y2="0">
+					<stop offset="0" stop-color="#b7d9ec" stop-opacity="0.22" />
+					<stop offset="0.38" stop-color="#fff7e4" />
+					<stop offset="0.68" stop-color="#ffd8a1" />
+					<stop offset="1" stop-color="#c3dff1" stop-opacity="0.28" />
+				</linearGradient>
+				<radialGradient id="nebula-blue">
+					<stop offset="0" stop-color="#5e94c5" stop-opacity="0.32" />
+					<stop offset="1" stop-color="#162741" stop-opacity="0" />
+				</radialGradient>
+				<radialGradient id="nebula-violet">
+					<stop offset="0" stop-color="#ad709b" stop-opacity="0.22" />
+					<stop offset="1" stop-color="#4b294e" stop-opacity="0" />
+				</radialGradient>
+				<filter id="soft-glow" x="-60%" y="-60%" width="220%" height="220%">
+					<feGaussianBlur stdDeviation="12" />
+				</filter>
+				<filter id="fine-glow" x="-40%" y="-80%" width="180%" height="260%">
+					<feGaussianBlur stdDeviation="4" />
+				</filter>
+				<pattern id="star-field" width="148" height="112" patternUnits="userSpaceOnUse">
+					<circle cx="14" cy="19" r="1.3" fill="#d8e6f4" opacity="0.68" />
+					<circle cx="49" cy="72" r="0.8" fill="#d8e6f4" opacity="0.44" />
+					<circle cx="91" cy="24" r="1" fill="#fff0d6" opacity="0.68" />
+					<circle cx="132" cy="88" r="1.4" fill="#bfd3eb" opacity="0.56" />
+					<circle cx="72" cy="101" r="0.65" fill="#ffffff" opacity="0.56" />
+				</pattern>
+			</defs>
+
+			<rect width="1200" height="720" fill="url(#space-depth)" />
+			<rect width="1200" height="720" fill="url(#star-field)" opacity="0.8" />
+			<ellipse class="nebula nebula--blue" cx="815" cy="348" rx="385" ry="235" fill="url(#nebula-blue)" />
+			<ellipse class="nebula nebula--violet" cx="1000" cy="430" rx="300" ry="180" fill="url(#nebula-violet)" />
+
+			<g class="star-sparkles" fill="#e8eff9">
+				<circle class="spark spark--one" cx="1040" cy="127" r="2.2" />
+				<circle class="spark spark--two" cx="1073" cy="535" r="1.7" />
+				<circle class="spark spark--three" cx="691" cy="134" r="1.8" />
+				<circle class="spark spark--four" cx="1132" cy="305" r="1.4" />
+			</g>
+
+			<g class="accretion-disc">
+				<ellipse cx="824" cy="366" rx="327" ry="125" fill="none" stroke="url(#accretion-color)" stroke-width="20" opacity="0.55" filter="url(#soft-glow)" />
+				<ellipse cx="824" cy="366" rx="306" ry="112" fill="none" stroke="url(#accretion-color)" stroke-width="12" opacity="0.88" />
+				<ellipse cx="824" cy="366" rx="278" ry="94" fill="none" stroke="#f8e6c7" stroke-width="2" stroke-dasharray="4 15" opacity="0.72" />
+				<path d="M 507 366 C 574 510 1074 510 1141 366" fill="none" stroke="url(#accretion-color)" stroke-width="17" stroke-linecap="round" opacity="0.9" filter="url(#fine-glow)" />
+				<path class="flow-line" d="M 510 366 C 583 475 1065 475 1138 366" fill="none" stroke="#fff2d9" stroke-width="2.4" stroke-dasharray="2 12" stroke-linecap="round" opacity="0.9" />
+			</g>
+
+			<circle cx="824" cy="366" r="137" fill="#050912" opacity="0.84" filter="url(#soft-glow)" />
+			<circle cx="824" cy="366" r="117" fill="url(#black-hole-core)" />
+			<circle class="photon-ring" cx="824" cy="366" r="119" fill="none" stroke="url(#photon-color)" stroke-width="4" />
+			<path d="M 708 346 A 118 118 0 0 1 940 346" fill="none" stroke="#fff8e8" stroke-width="3.5" stroke-linecap="round" opacity="0.93" filter="url(#fine-glow)" />
+			<path d="M 724 445 C 772 481 876 481 924 445" fill="none" stroke="#ffc98e" stroke-width="2" opacity="0.6" />
+		</svg>
+	</div>
+	<div class="black-hole-shade" aria-hidden="true"></div>
+
+	<div class="black-hole-copy">
+		<p class="black-hole-eyebrow">{eyebrow}</p>
+		<h1 id="black-hole-title">Mathematica<br /><span>Physica</span></h1>
+		<p class="black-hole-lead">{lead}</p>
+		<nav class="black-hole-actions" aria-label="Ana sayfa">
+			<a class="black-hole-primary" href={`${base}library/`}>{enterLabel}<span aria-hidden="true"> ↗</span></a>
+			<a class="black-hole-skip" href={`${base}library/#groups`}>{skipLabel}</a>
+		</nav>
+		<div class="black-hole-links">
+			<a href={`${base}research/`}>Kaynaklar, tarihçe ve kavram bağlantıları</a>
+			<a href={`${base}workspace/`}>Kişisel çalışma alanı</a>
+		</div>
+	</div>
+
+	<p class="black-hole-caption">Özgün sanatsal temsil · Fiziksel simülasyon değildir</p>
+</section>
+
+<style>
+	.black-hole-intro {
+		position: relative;
+		display: flex;
+		align-items: center;
+		isolation: isolate;
+		width: 100%;
+		min-height: clamp(36rem, 76svh, 50rem);
+		margin-inline: 0;
+		padding: clamp(2.5rem, 7vw, 6.5rem) clamp(1.35rem, 9vw, 8rem);
+		overflow: hidden;
+		background: #03050a;
+		color: #f5f3ee;
+		font-family: var(--sl-font);
+	}
+
+	:global(main > .content-panel:first-child) { display: none; }
+
+	.black-hole-scene,
+	.black-hole-shade { position: absolute; inset: 0; }
+	.black-hole-scene { z-index: -2; }
+	.black-hole-scene svg { display: block; width: 100%; height: 100%; }
+	.black-hole-shade {
+		z-index: -1;
+		background:
+			linear-gradient(90deg, #03050af2 0%, #03050add 26%, #03050a73 47%, #03050a00 78%),
+			linear-gradient(0deg, #03050a73 0%, transparent 33%);
+	}
+
+	.black-hole-copy { position: relative; z-index: 1; width: min(100%, 35rem); }
+	.black-hole-eyebrow {
+		margin: 0 0 1.25rem;
+		color: #c9d5df;
+		font-size: 0.75rem;
+		font-weight: 650;
+		letter-spacing: 0.19em;
+		text-transform: uppercase;
+	}
+	.black-hole-copy h1 {
+		margin: 0;
+		color: #f7f4ee;
+		font-family: Georgia, "Times New Roman", serif;
+		font-size: clamp(3.8rem, 8vw, 7.1rem);
+		font-weight: 500;
+		letter-spacing: -0.065em;
+		line-height: 0.88;
+	}
+	.black-hole-copy h1 span { color: #d9c2a2; }
+	.black-hole-lead {
+		max-width: 34ch;
+		margin: 1.8rem 0 0;
+		color: #e4e7ea;
+		font-family: Georgia, "Times New Roman", serif;
+		font-size: clamp(1.15rem, 2.1vw, 1.42rem);
+		line-height: 1.55;
+	}
+	.black-hole-actions {
+		display: flex;
+		align-items: center;
+		flex-wrap: wrap;
+		gap: 0.85rem 1.35rem;
+		margin-top: 2.1rem;
+	}
+	.black-hole-actions a,
+	.black-hole-links a { color: inherit; font-size: 0.9rem; text-underline-offset: 0.2em; }
+	.black-hole-actions a:focus-visible,
+	.black-hole-links a:focus-visible {
+		outline: 3px solid #f7dfb4;
+		outline-offset: 4px;
+	}
+	.black-hole-primary {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.4rem;
+		padding: 0.8rem 1.15rem;
+		border: 1px solid #e7d2af;
+		border-radius: 999px;
+		background: #e8d5b8;
+		color: #101219 !important;
+		font-weight: 650;
+		text-decoration: none;
+		transition: background-color 180ms ease, transform 180ms ease;
+	}
+	.black-hole-primary:hover { transform: translateY(-2px); background: #f5e7d2; }
+	.black-hole-skip { color: #f2f0eb; }
+	.black-hole-links { display: flex; flex-wrap: wrap; gap: 0.55rem 1.25rem; margin-top: 1.65rem; }
+	.black-hole-links a { color: #d2d8dd; font-size: 0.78rem; }
+	.black-hole-caption {
+		position: absolute;
+		right: clamp(1rem, 3vw, 2.25rem);
+		bottom: 0.85rem;
+		margin: 0;
+		color: #bbc4ce;
+		font-family: var(--sl-font);
+		font-size: 0.66rem;
+		letter-spacing: 0.025em;
+		text-align: right;
+	}
+
+	.nebula--blue { animation: nebula-breathe 14s ease-in-out infinite alternate; transform-origin: 50% 50%; }
+	.nebula--violet { animation: nebula-breathe 19s ease-in-out -6s infinite alternate-reverse; transform-origin: 50% 50%; }
+	.flow-line { animation: disk-flow 24s linear infinite; }
+	.photon-ring { animation: ring-breathe 9s ease-in-out infinite alternate; transform-origin: 824px 366px; }
+	.spark { animation: star-twinkle 4.2s ease-in-out infinite alternate; }
+	.spark--two { animation-delay: -1.3s; }
+	.spark--three { animation-delay: -2.7s; }
+	.spark--four { animation-delay: -0.8s; }
+
+	@keyframes nebula-breathe {
+		from { opacity: 0.68; transform: scale(0.97); }
+		to { opacity: 1; transform: scale(1.035); }
+	}
+	@keyframes disk-flow { to { stroke-dashoffset: -140; } }
+	@keyframes ring-breathe { from { opacity: 0.66; stroke-width: 3; } to { opacity: 1; stroke-width: 5; } }
+	@keyframes star-twinkle { from { opacity: 0.4; } to { opacity: 1; } }
+
+	@media (max-width: 44rem) {
+		.black-hole-intro {
+			align-items: flex-end;
+			min-height: max(39rem, 86svh);
+			padding: 2.5rem 1.35rem 3.5rem;
+		}
+		.black-hole-scene svg { width: 140%; max-width: none; height: 75%; margin-left: -55%; }
+		.black-hole-shade {
+			background:
+				linear-gradient(0deg, #03050afc 0%, #03050aeb 28%, #03050a70 60%, #03050a00 82%),
+				radial-gradient(ellipse at 60% 33%, transparent 5%, #03050a22 70%);
+		}
+		.black-hole-copy { width: 100%; }
+		.black-hole-copy h1 { font-size: clamp(2.4rem, 12vw, 4.75rem); }
+		.black-hole-lead { max-width: 33ch; margin-top: 1.3rem; font-size: 1.08rem; }
+		.black-hole-actions { margin-top: 1.5rem; }
+		.black-hole-links { gap: 0.45rem 1rem; margin-top: 1.35rem; }
+		.black-hole-links a { font-size: 0.72rem; }
+		.black-hole-caption { bottom: 0.45rem; left: 1.35rem; right: 1.35rem; font-size: 0.6rem; }
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.nebula--blue,
+		.nebula--violet,
+		.flow-line,
+		.photon-ring,
+		.spark,
+		.black-hole-primary { animation: none; transition: none; }
+	}
+</style>

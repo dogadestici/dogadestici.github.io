@@ -1,0 +1,19 @@
+{/* Apply saved reading and focus preferences before the browser paints the page. */}
+<script is:inline>
+	(() => {
+		const root = document.documentElement;
+		const themes = ['white', 'warm', 'cool', 'black', 'matte'];
+		let storedTheme = 'white';
+		let focusEnabled = false;
+		try {
+			storedTheme = localStorage.getItem('mathematica-physica-theme') ?? 'white';
+			focusEnabled = localStorage.getItem('mathematica-physica-focus') === 'true';
+		} catch {
+			// Keep the white default when browser storage is unavailable.
+		}
+		const theme = themes.includes(storedTheme) ? storedTheme : 'white';
+		root.dataset.readingTheme = theme;
+		root.dataset.theme = theme === 'black' || theme === 'matte' ? 'dark' : 'light';
+		if (focusEnabled) root.dataset.focusMode = 'true';
+	})();
+</script>
