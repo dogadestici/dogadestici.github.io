@@ -1,6 +1,6 @@
 "use strict";
 
-AOS.init();
+if (typeof AOS !== "undefined") AOS.init();
 
 function toggleCvMenu(event) {
   event.stopPropagation();

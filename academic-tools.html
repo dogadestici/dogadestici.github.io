@@ -286,68 +286,14 @@
         }
       }
     </style>
-  </head>
+  <link rel="stylesheet" href="css/detail-theme.css">
+</head>
 
   <body>
-    <header id="header" class="header">
-      <div class="container container-lg">
-        <div class="header-nav">
-          <a href="index.html" class="logo">DOĞA DESTİCİ</a>
-
-          <button
-            id="nav-btn"
-            class="nav-btn"
-            type="button"
-            aria-label="Menüyü Aç/Kapat"
-            aria-controls="nav"
-            aria-expanded="false"
-          >
-            <img
-              id="nav-btn-img"
-              src="img/icons/open.svg"
-              alt=""
-              aria-hidden="true"
-            />
-          </button>
-
-          <nav id="nav" class="nav">
-            <ul class="nav-list">
-              <li class="nav-item">
-                <a href="index.html" class="nav-link">Anasayfa</a>
-              </li>
-              <li class="nav-item">
-                <a href="akademik.html" class="nav-link active">Akademik</a>
-              </li>
-              <li class="nav-item">
-                <a href="sosyal.html" class="nav-link">Sosyal</a>
-              </li>
-              <li class="nav-item">
-                <a href="index.html#contact" class="nav-link">İletişim</a>
-              </li>
-              <li class="nav-item">
-                <a href="en/academic-tools.html" class="nav-link">🇬🇧 EN</a>
-              </li>
-              <li class="nav-item">
-                <button
-                  id="darkModeToggle"
-                  class="dark-toggle-btn"
-                  type="button"
-                  aria-label="Açık veya koyu temaya geç"
-                  aria-pressed="false"
-                >
-                  ◑ MODE
-                </button>
-              </li>
-            </ul>
-          </nav>
-        </div>
-      </div>
-    </header>
+    <a class="detail-skip" href="#detail-content">İçeriğe geç</a><header class="detail-header"><a class="detail-brand" href="index.html#about">doğa<span>.</span></a><nav class="detail-nav" aria-label="Gezinme"><a href="index.html#about">Ana sayfa</a><a class="detail-secondary" href="index.html#research">Araştırma</a><a class="detail-secondary" href="index.html#events">Yaşam & etkinlikler</a><a href="en/academic-tools.html">EN</a><button id="detail-theme-toggle" aria-label="Temayı değiştir">◐</button></nav></header><div id="detail-content"></div>
 
     <main class="projects-container">
-      <a href="akademik.html" class="back-btn">
-        ← Akademik Çalışmalara Dön
-      </a>
+      <a href="index.html#research" class="back-btn">← Portfolyoya dön</a>
 
       <div class="page-intro" data-aos="fade-up">
         <h1 class="page-title">Araştırma Araçları & Kaynaklar</h1>
@@ -1034,5 +980,6 @@ if __name__ == "__main__":
         }
       });
     </script>
-  </body>
+  <script src="js/detail-theme.js"></script>
+</body>
 </html> 

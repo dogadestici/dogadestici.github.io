@@ -104,34 +104,14 @@
         border-color: #ffffff !important;
       }
     </style>
-  </head>
+  <link rel="stylesheet" href="css/detail-theme.css">
+</head>
 
   <body>
-    <header id="header" class="header">
-      <div class="container container-lg">
-        <div class="header-nav">
-          <a href="index.html" class="logo">DOĞA DESTİCİ</a>
-          <button id="nav-btn" class="nav-btn" aria-label="Menüyü Aç/Kapat">
-            <img id="nav-btn-img" src="img/icons/open.svg" alt="Menü" />
-          </button>
-          <nav id="nav" class="nav">
-            <ul class="nav-list">
-              <li class="nav-item"><a href="index.html" class="nav-link">Anasayfa</a></li>
-              <li class="nav-item"><a href="akademik.html" class="nav-link">Akademik</a></li>
-              <li class="nav-item"><a href="sosyal.html" class="nav-link">Sosyal</a></li>
-              <li class="nav-item"><a href="index.html#contact" class="nav-link">İletişim</a></li> 
-              <li class="nav-item"><a href="en/gezi-erasmus.html" class="nav-link">🇬🇧EN</a></li> 
-              <li class="nav-item">
-                <button id="darkModeToggle" class="dark-toggle-btn">◑ MODE</button>
-              </li>
-            </ul>
-          </nav>
-        </div>
-      </div>
-    </header>
+    <a class="detail-skip" href="#detail-content">İçeriğe geç</a><header class="detail-header"><a class="detail-brand" href="index.html#about">doğa<span>.</span></a><nav class="detail-nav" aria-label="Gezinme"><a href="index.html#about">Ana sayfa</a><a class="detail-secondary" href="index.html#research">Araştırma</a><a class="detail-secondary" href="index.html#events">Yaşam & etkinlikler</a><a href="en/gezi-erasmus.html">EN</a><button id="detail-theme-toggle" aria-label="Temayı değiştir">◐</button></nav></header><div id="detail-content"></div>
 
     <div class="academic-info-container">
-      <a href="gezi.html" class="back-btn">← Gezi Sayfasına Dön</a>
+      <a href="index.html#events" class="back-btn">← Portfolyoya dön</a>
 
       <section id="erasmus-giris" class="academic-section" style="padding-top: 10px;">
         <h3 class="section-title-sub">Erasmus+ Gençlik Projeleri Nedir & Nasıl Katılınır?</h3>
@@ -164,7 +144,7 @@
         <div class="project-date">// Pignola, İtalya — Mayıs 2024 //</div>
         
         <div style="text-align: center;" data-aos="fade-up">
-          <img src="img/travel/italya_pignola.jpg" alt="İtalya Pignola Gençlik Değişimi" class="fanzin-img-frame" onerror="this.src='img/works/proje-italya.jpeg'"  loading="lazy" />
+          <img src="img/works/proje-italya.jpeg" alt="İtalya Pignola Gençlik Değişimi" class="fanzin-img-frame"   loading="lazy" />
           <p class="fanzin-img-sub">Dijital Hikaye Anlatımı, Video Prodüksiyonu ve Kültürlerarası Değişim</p>
         </div>
 
@@ -180,7 +160,7 @@
         <div class="project-date">// San Lorenzo de El Escorial, İspanya — Şubat 2026 //</div>
         
         <div style="text-align: center;" data-aos="fade-up">
-          <img src="img/travel/ispanya_escorial.jpg" alt="İspanya San Lorenzo de El Escorial Projesi" class="fanzin-img-frame" onerror="this.src='img/works/proje-madrid.jpg'"  loading="lazy" />
+          <img src="img/works/proje-madrid.JPG" alt="İspanya San Lorenzo de El Escorial Projesi" class="fanzin-img-frame"   loading="lazy" />
           <p class="fanzin-img-sub">Sürdürülebilirlik, Çevre Sorumluluğu ve Sosyal İnovasyon Girişimleri</p>
         </div>
 
@@ -230,5 +210,6 @@
       referrerpolicy="no-referrer"
     ></script>
     <script src="js/site.js"></script>
-  </body>
+  <script src="js/detail-theme.js"></script>
+</body>
 </html>

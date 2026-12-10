@@ -142,34 +142,14 @@
         color: #ffffff !important;
       }
     </style>
-  </head>
+  <link rel="stylesheet" href="css/detail-theme.css">
+</head>
 
   <body>
-    <header id="header" class="header">
-      <div class="container container-lg">
-        <div class="header-nav">
-          <a href="index.html" class="logo">DOĞA DESTİCİ</a>
-          <button id="nav-btn" class="nav-btn" aria-label="Menüyü Aç/Kapat">
-            <img id="nav-btn-img" src="img/icons/open.svg" alt="Menü" />
-          </button>
-          <nav id="nav" class="nav">
-            <ul class="nav-list">
-              <li class="nav-item"><a href="index.html" class="nav-link">Anasayfa</a></li>
-              <li class="nav-item"><a href="akademik.html" class="nav-link">Akademik</a></li>
-              <li class="nav-item"><a href="sosyal.html" class="nav-link active">Sosyal</a></li>
-              <li class="nav-item"><a href="index.html#contact" class="nav-link">İletişim</a></li>
-              <li class="nav-item"><a href="en/topluluklar.html" class="nav-link">🇬🇧EN</a></li>
-              <li class="nav-item">
-                <button id="darkModeToggle" class="dark-toggle-btn">◑ MODE</button>
-              </li>
-            </ul>
-          </nav>
-        </div>
-      </div>
-    </header>
+    <a class="detail-skip" href="#detail-content">İçeriğe geç</a><header class="detail-header"><a class="detail-brand" href="index.html#about">doğa<span>.</span></a><nav class="detail-nav" aria-label="Gezinme"><a href="index.html#about">Ana sayfa</a><a class="detail-secondary" href="index.html#research">Araştırma</a><a class="detail-secondary" href="index.html#events">Yaşam & etkinlikler</a><a href="en/topluluklar.html">EN</a><button id="detail-theme-toggle" aria-label="Temayı değiştir">◐</button></nav></header><div id="detail-content"></div>
 
     <div class="academic-info-container">
-      <a href="sosyal.html" class="back-btn">← Sosyal Sayfasına Dön</a>
+      <a href="index.html#events" class="back-btn">← Portfolyoya dön</a>
 
       <section id="topluluklarim" class="academic-section" style="padding-top: 10px;">
         <h3 class="section-title-sub">Topluluklarım</h3>
@@ -191,7 +171,7 @@
         <h3 class="section-title-sub">Ankarock & Metal Müzik Topluluğu</h3>
 
         <div style="text-align: center;" data-aos="fade-up">
-          <img src="img/social/ankarock.jpg" alt="AnkaRock Sahnesi" class="fanzin-img-frame" onerror="this.src='img/works/ankarock.jpeg'" />
+          <img src="img/works/ankarock.jpeg" alt="AnkaRock Sahnesi" class="fanzin-img-frame"  />
           <p class="fanzin-img-sub">Ankarock Tanışma Etkinliği - 25.10.2023</p>
         </div>
 
@@ -289,5 +269,6 @@
       referrerpolicy="no-referrer"
     ></script>
     <script src="js/site.js"></script>
-  </body>
+  <script src="js/detail-theme.js"></script>
+</body>
 </html>
