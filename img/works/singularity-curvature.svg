@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" role="img" aria-labelledby="title desc">
+<title id="title">Curvature near a black hole centre</title>
+<desc id="desc">A qualitative comparison: Schwarzschild curvature diverges towards the centre, while the Hayward model approaches a finite central value.</desc>
+<rect width="1000" height="500" fill="#1c1c1c"/>
+<g stroke="#4a4a4a" stroke-width="1"><path d="M128 95H900M128 172H900M128 249H900M128 326H900"/><path d="M280 80V405M435 80V405M590 80V405M745 80V405"/></g>
+<path d="M128 75V405H910" fill="none" stroke="#c5c1bd" stroke-width="2"/>
+<path d="M143 78 C148 175 170 257 235 322 C312 377 450 394 898 400" fill="none" stroke="#e3deda" stroke-width="5" stroke-linecap="round" stroke-dasharray="12 9"/>
+<path d="M128 225 C197 225 218 230 247 250 C307 299 342 348 414 377 C495 398 620 400 898 400" fill="none" stroke="#c37c70" stroke-width="6" stroke-linecap="round"/>
+<g font-family="Georgia,serif" fill="#e3deda"><text x="36" y="76" font-size="24" font-style="italic">K(r)</text><text x="914" y="435" font-size="24" font-style="italic">r</text><text x="117" y="437" font-size="18">0</text><text x="655" y="106" font-size="21">Schwarzschild</text><text x="655" y="150" font-size="21">Hayward</text></g>
+<path d="M590 99h48" stroke="#e3deda" stroke-width="4" stroke-dasharray="10 8"/><path d="M590 143h48" stroke="#c37c70" stroke-width="5"/>
+</svg>
