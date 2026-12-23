@@ -73,6 +73,16 @@
       .tempest-article figcaption { margin-top: .8em; font-size: .9rem; line-height: 1.6; color: var(--muted); }
       .tempest-sources { padding-left: 1.5em; font-size: .95rem; line-height: 1.7; overflow-wrap: anywhere; }
       .tempest-article h3 { margin: 2em 0 1em; }
+      /* Tempest: a comfortable reading measure and clear section breaks. */
+      .tempest-article .text-block { max-width: 68ch; font-size: 1.22rem; font-weight: 500; line-height: 1.85; text-align: left; }
+      .tempest-article .text-block p { margin-bottom: 1.35em; }
+      .tempest-article h3 { margin: 2.5em 0 1em; font-size: 1.25rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+      .tempest-article blockquote { color: #8c3030; border-left-color: #a04444; font-size: 1.1em; font-style: italic; }
+      html[data-theme="dark"] .tempest-article blockquote { color: #e99a95; border-left-color: #cf7772; }
+      @media (max-width: 600px) {
+        .tempest-article .text-block { font-size: 1.12rem; line-height: 1.8; }
+        .tempest-article h3 { font-size: 1.12rem; }
+      }
       body.dark-mode .academic-section { border-bottom-color: #ffffff !important; }
       body.dark-mode .section-title-sub,
       body.dark-mode .text-block p,

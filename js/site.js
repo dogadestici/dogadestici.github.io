@@ -22,7 +22,7 @@ function copyPythonCode() {
     const btn = document.querySelector(".copy-code-btn");
     btn.textContent = isEnPage ? "✓ Copied!" : "✓ Kopyalandı!";
     setTimeout(() => {
-      btn.textContent = isEnPage ? "📋 Copy Code" : "📋 Kodu Kopyala";
+      btn.textContent = isEnPage ? "Copy Code" : "Kodu Kopyala";
     }, 2000);
   });
 }
