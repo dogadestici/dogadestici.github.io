@@ -29,3 +29,5 @@ html[data-theme=dark]{--tools-code-bg:#111;--tools-code-text:#eee;--tools-inline
 body .back-btn.blog-article-back { position: fixed; z-index: 110; left: max(16px, env(safe-area-inset-left)); top: calc(76px + 12px); padding: 12px 16px !important; background: var(--paper) !important; color: var(--text) !important; border: 1px solid var(--rule) !important; box-shadow: 0 3px 14px rgba(0,0,0,.15) !important; }
 body .back-btn.blog-article-back:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; }
 @media (max-width: 700px) { body .back-btn.blog-article-back { top: calc(65px + 10px); } }
+
+.academic-info-container.article-view > #tempest .section-title-sub { text-align: left !important; }

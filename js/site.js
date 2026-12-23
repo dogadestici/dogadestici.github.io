@@ -20,7 +20,7 @@ function copyPythonCode() {
   const codeText = document.getElementById("pythonCodeBlock").innerText;
   navigator.clipboard.writeText(codeText).then(() => {
     const btn = document.querySelector(".copy-code-btn");
-    btn.textContent = isEnPage ? "✓ Copied!" : "✓ Kopyalandı!";
+    btn.textContent = isEnPage ? "Copied!" : "Kopyalandı!";
     setTimeout(() => {
       btn.textContent = isEnPage ? "Copy Code" : "Kodu Kopyala";
     }, 2000);

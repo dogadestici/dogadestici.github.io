@@ -49,5 +49,5 @@ body{background-attachment:scroll}.hero,.projects,.contact{background-attachment
 
 /* Keep the existing entrance design while centering the black hole on narrow screens. */
 @media (max-width: 1024px) and (orientation: portrait) {
-  .cosmos { background-position: center, right center; }
+  .cosmos { background-position: center, 90% center; }
 }
