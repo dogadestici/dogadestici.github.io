@@ -47,26 +47,7 @@ body{background-attachment:scroll}.hero,.projects,.contact{background-attachment
 
 .spotify-link{display:inline-flex;align-items:center;gap:6px}.spotify-link img{display:block;width:16px;height:16px}
 
-/* Keep the black hole visible within portrait screens without inverting it. */
+/* Keep the existing entrance design while centering the black hole on narrow screens. */
 @media (max-width: 1024px) and (orientation: portrait) {
-  .entrance { align-items: flex-start; }
-  .entrance-content { margin-top: clamp(45px, 10svh, 100px); margin-right: 24px; }
-  .cosmos {
-    inset: 0;
-    opacity: 1;
-    animation: none;
-    background-color: #090909;
-    background-image: linear-gradient(to bottom, #090909 0%, rgba(9,9,9,.94) 36%, rgba(9,9,9,.25) 65%, transparent 82%), url('../img/black-hole-entrance.png');
-    background-size: 100% 100%, auto 58%;
-    background-position: center, 82% 88%;
-    background-repeat: no-repeat;
-  }
-  .cosmic-dust { display: none; }
-  html[data-theme=light] .entrance .cosmos {
-    opacity: 1;
-    filter: grayscale(1);
-    background-color: #f2f2f2;
-    background-image: linear-gradient(to bottom, #f2f2f2 0%, rgba(242,242,242,.97) 36%, rgba(242,242,242,.35) 65%, transparent 82%), url('../img/black-hole-entrance.png');
-  }
-  html[data-theme=light] .entrance-index { color: #222; background: rgba(242,242,242,.85); padding: 4px 6px; }
+  .cosmos { background-position: center, right center; }
 }

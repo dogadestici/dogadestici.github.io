@@ -13,6 +13,7 @@
     const target = id && document.getElementById(id);
     const article = target && articles.find(item => item === target || item.contains(target));
 
+    if (container) container.classList.toggle('article-view', Boolean(article));
     articles.forEach(item => { item.hidden = Boolean(article && item !== article); });
     if (intro) intro.hidden = Boolean(article);
     if (article && article.tagName === 'DETAILS') article.open = true;
@@ -26,6 +27,7 @@
   });
 
   if (back) {
+    back.classList.add('blog-article-back');
     back.href = 'blog.html';
     back.textContent = document.documentElement.lang === 'en' ? '← Back to all articles' : '← Tüm yazılara dön';
   }

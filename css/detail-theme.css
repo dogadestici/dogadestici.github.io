@@ -14,3 +14,18 @@ body{background-attachment:scroll!important}
 .fanzin-tip-box :is(p,li,strong,code,a),.academic-card :is(h2,h3,p,span),.collab-box :is(p,li,strong){color:var(--text)!important}
 html[data-theme=light]{--tools-code-bg:#e5e5e5;--tools-code-text:#222;--tools-inline-code-bg:#dedede;--tools-inline-code-text:#222}
 html[data-theme=dark]{--tools-code-bg:#111;--tools-code-text:#eee;--tools-inline-code-bg:#353535;--tools-inline-code-text:#eee}
+
+/* Article pages hide every section except the selected story. */
+.academic-info-container > [hidden] { display: none !important; }
+
+/* A selected story reads as a page instead of a boxed accordion. */
+.academic-info-container.article-view > .academic-section .section-title-sub { text-align: center !important; }
+.academic-info-container.article-view > .academic-section .text-block { margin-left: auto; margin-right: auto; }
+.academic-info-container.article-view > .academic-accordion { border: 0 !important; background: transparent !important; overflow: visible; }
+.academic-info-container.article-view > .academic-accordion > .academic-accordion__summary { justify-content: center; text-align: center; }
+.academic-info-container.article-view > .academic-accordion > .academic-accordion__content { background: transparent !important; max-width: 820px; margin: 0 auto; }
+
+/* Keep the return link available while reading long articles. */
+body .back-btn.blog-article-back { position: fixed; z-index: 110; left: max(16px, env(safe-area-inset-left)); top: calc(76px + 12px); padding: 12px 16px !important; background: var(--paper) !important; color: var(--text) !important; border: 1px solid var(--rule) !important; box-shadow: 0 3px 14px rgba(0,0,0,.15) !important; }
+body .back-btn.blog-article-back:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; }
+@media (max-width: 700px) { body .back-btn.blog-article-back { top: calc(65px + 10px); } }
