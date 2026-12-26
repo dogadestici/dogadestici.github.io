@@ -97,6 +97,197 @@
         </div>
       </section>
 
+      <details id="bayram-tekin-seminer" class="academic-accordion" data-aos="fade-up" aria-labelledby="bayram-tekin-seminer-title">
+        <summary id="bayram-tekin-seminer-title" class="academic-accordion__summary"><span class="academic-accordion__title">Where Does Energy Live on a Manifold?</span></summary>
+        <div class="academic-accordion__content text-block" data-aos="fade-up">
+          <p><strong>Bayram Tekin | METU Department of Mathematics Seminars | October 1, 2026</strong></p>
+          <p>On October 1, 2026, I attended a seminar given by Prof. Bayram Tekin as part of the METU Department of Mathematics seminar series. It concerned the geometric definition of conserved physical quantities in general relativity. At its center was the problem of expressing quantities such as energy, momentum, and angular momentum through the curvature tensors of spacetime.</p>
+          <p>The seminar centered on Emel Altaş and Bayram Tekin's <a href="https://arxiv.org/abs/2607.25646" target="_blank" rel="noopener"><em>Conserved Gravitational Charges as Curvature Fluxes</em></a>, but also touched on a broader range of topics, including matter and geometry, black holes, the positive energy theorem, three-dimensional gravity, cosmological solutions, and the Hamiltonian formalism.</p>
+          <p>This article is an expanded version of the notes I took during the seminar, supplemented by the related literature. It is not a verbatim transcript.</p>
+          <h4>The relationship between matter and geometry</h4>
+          <p>One of the central relationships emphasized at the beginning of the seminar can be summarized as:</p>
+          <p><strong>Matter → Geometry → Matter</strong></p>
+          <p>In general relativity, matter and energy affect the geometry of spacetime, and the resulting geometry determines the motion of matter.</p>
+          <p>Einstein's field equations,</p>
+          <p>\[R_{\mu\nu}-\frac12 Rg_{\mu\nu}+\Lambda g_{\mu\nu}
+=\frac{8\pi G}{c^4}T_{\mu\nu},\]</p>
+          <p>are the mathematical expression of this relationship. The left-hand side consists of geometric quantities, while the right-hand side contains the energy-momentum tensor.</p>
+          <p>In Newtonian mechanics, gravity is described as a force acting between bodies; in general relativity it becomes a dynamic property of spacetime geometry. Geometry is therefore not merely a fixed background for physical events, but part of the dynamics of the physical system.</p>
+          <p>This distinction is particularly clear in black-hole solutions.</p>
+          <h4>A black hole: pure geometry?</h4>
+          <p>In classical general relativity, the exterior of a black hole formed through gravitational collapse can be described by the vacuum Einstein equations.</p>
+          <p>In the Schwarzschild solution, although in the vacuum region outside the black hole</p>
+          <p>\[R_{\mu\nu}=0,\]</p>
+          <p>the Riemann curvature tensor is generally nonzero:</p>
+          <p>\[R^\rho{}_{\sigma\mu\nu}\neq 0.\]</p>
+          <p>A vanishing Ricci tensor does not imply a vanishing Riemann tensor. Vacuum spacetime is therefore not necessarily flat.</p>
+          <p>Schwarzschild geometry is a basic example. Although the energy-momentum tensor vanishes outside the black hole, spacetime curvature still determines the motion of test particles and tidal effects.</p>
+          <p>The black hole's total mass is related not only to the local matter distribution but also to the asymptotic geometry of spacetime.</p>
+          <h4>Local sources and global quantities</h4>
+          <p>One phrase in my seminar notes is:</p>
+          <p><strong>Source is local, geometry is global.</strong></p>
+          <p>Einstein's field equations are local differential equations. Defining a quantity such as the total energy of a spacetime, however, also requires its asymptotic structure and boundary conditions.</p>
+          <p>ADM energy is a central example.</p>
+          <p>In the formalism developed by Arnowitt, Deser, and Misner, the total energy of an asymptotically flat spacetime is defined using a surface integral at infinity.</p>
+          <p>In suitable asymptotically Cartesian coordinates and units with \(c=1\),</p>
+          <p>\[E_{\mathrm{ADM}}
+=
+\frac{1}{16\pi G}
+\lim_{r\to\infty}
+\int_{S_r}
+(\partial_jh_{ij}-\partial_i h_{jj})
+n^i\,dS\]</p>
+          <p>is obtained.</p>
+          <p>The total energy is calculated from the metric's behavior at infinity. The integrand contains first derivatives of the metric perturbation.</p>
+          <p>One motivation behind Altaş and Tekin's work is to express these conserved charges directly in terms of curvature tensors.</p>
+          <h4>Coordinate invariance and Riemann curvature</h4>
+          <p>In differential geometry, the behavior of geometric quantities under coordinate transformations is fundamental.</p>
+          <p>The Christoffel symbols,</p>
+          <p>\[\Gamma^\rho_{\mu\nu}
+=
+\frac12 g^{\rho\sigma}
+\left(
+\partial_\mu g_{\sigma\nu}
++\partial_\nu g_{\sigma\mu}
+-\partial_\sigma g_{\mu\nu}
+\right)\]</p>
+          <p>are built from first derivatives of the metric. They are not, however, a tensor. With suitable normal coordinates they can be made to vanish at a given point.</p>
+          <p>The Riemann curvature tensor, by contrast, obeys a tensorial transformation law and represents the coordinate-independent geometric content of curvature.</p>
+          <p>Expressing conserved gravitational charges through the Riemann tensor is therefore a geometrically natural approach.</p>
+          <p>This does not mean that conventional ADM charges are arbitrary coordinate-dependent quantities. Under suitable asymptotic conditions, ADM charges have geometric meaning. The curvature-based approach provides a different mathematical representation of the same physical quantities.</p>
+          <h4>Symmetries and conserved quantities</h4>
+          <p>There is a fundamental relationship between symmetries of physical systems and conserved quantities.</p>
+          <p>Time-translation symmetry is associated with energy, spatial translation with linear momentum, and rotational symmetry with angular momentum.</p>
+          <p>Killing vectors are one geometric expression of these symmetries in general relativity.</p>
+          <p>A Killing vector \(\xi^\mu\) satisfies</p>
+          <p>\[\nabla_\mu\xi_\nu+\nabla_\nu\xi_\mu=0.\]</p>
+          <p>This condition means that the metric is unchanged under the flow generated by the vector field.</p>
+          <p>Field equations, background symmetries, and boundary conditions all play a role in defining conserved gravitational charges.</p>
+          <p>For total energy, the available time-translation symmetries and the asymptotic structure of spacetime are especially important.</p>
+          <h4>From the Riemann, Ricci, and Einstein tensors to the P tensor</h4>
+          <p>One of the seminar's central mathematical structures was the four-index \(P\) tensor constructed from the Riemann curvature tensor.</p>
+          <p>It is a particular combination of the Riemann and Ricci tensors, scalar curvature, and the metric.</p>
+          <p>One of its main properties is that it is divergence-free:</p>
+          <p>\[\nabla_\mu P^{\mu\nu\rho\sigma}=0.\]</p>
+          <p>A suitable index contraction is also related to the Einstein tensor, depending on the definition and curvature sign convention. In the convention used in the seminar:</p>
+          <p>\[P^\mu{}_{\nu\mu\sigma}=-(n-3)G_{\nu\sigma}.\]</p>
+          <p>Here \(n\) is the dimension of spacetime.</p>
+          <p>The vanishing of the coefficient when \(n=3\) is related to the special geometric structure of three-dimensional gravity.</p>
+          <p>The \(P\) tensor is also related to the Gauss–Bonnet curvature combination. In four dimensions, it is connected to the double Hodge dual of the Riemann tensor.</p>
+          <p>Its vanishing divergence is related to the Bianchi identities. Differential identities among curvature tensors can thus be used to construct conserved currents.</p>
+          <h4>Three-dimensional gravity and the Cotton tensor</h4>
+          <p>Three-dimensional spacetimes differ from four-dimensional ones in the structure of their curvature tensors.</p>
+          <p>In three dimensions, the Weyl tensor vanishes identically. The Riemann tensor can therefore be expressed entirely through the Ricci tensor and scalar curvature.</p>
+          <p>However, a vanishing Weyl tensor does not mean that every three-dimensional geometry has constant curvature.</p>
+          <p>The Cotton tensor plays an important role in the study of three-dimensional conformal geometry.</p>
+          <p>It is used in particular in three-dimensional modified gravity theories and models related to conformal geometry.</p>
+          <h4>AdS and dS spacetimes</h4>
+          <p>Anti-de Sitter and de Sitter spacetimes are maximally symmetric solutions of Einstein's equations with a cosmological constant.</p>
+          <p>Anti-de Sitter spacetime is associated with a negative cosmological constant, and de Sitter spacetime with a positive one.</p>
+          <p>These geometries differ, especially in their boundary structures and definitions of conserved energy.</p>
+          <p>In AdS spacetimes, conserved charges can be defined using suitable boundary conditions and asymptotic symmetries.</p>
+          <p>In de Sitter geometry, the absence of a globally timelike Killing vector makes a general definition of total energy more difficult.</p>
+          <p>AdS geometry has an important place in Altaş and Tekin's curvature-based approach to charges. However, the curvature-flux expression obtained for AdS cannot be directly transferred to asymptotically flat spacetimes by taking the cosmological constant to zero.</p>
+          <p>The 2026 paper addresses this problem using a suitable Killing potential for a flat background.</p>
+          <h4>Hamiltonian formalism and boundary terms</h4>
+          <p>The Regge–Teitelboim approach is a foundational contribution clarifying the role of boundary terms in the Hamiltonian formulation of general relativity.</p>
+          <p>Boundary contributions arising when the Hamiltonian is varied must be handled appropriately. If they are ignored, the functional derivative of the Hamiltonian may not be well defined.</p>
+          <p>Boundary terms are not merely a mathematical correction. They also play a role in defining physical quantities such as total energy, momentum, and angular momentum.</p>
+          <p>The Hamiltonian structure and boundary conditions must therefore be considered together when studying asymptotic conservation laws.</p>
+          <h4>Conserved charges through curvature</h4>
+          <p>At the center of Altaş and Tekin's 2026 paper is a reformulation of familiar conserved gravitational charges as curvature fluxes.</p>
+          <p>The basic method constructs surface integrals using linearized curvature tensors and background Killing symmetries.</p>
+          <p>The antisymmetric Killing potential used for flat spacetime satisfies</p>
+          <p>\[F^{\mu\nu}=-F^{\nu\mu},
+\qquad
+\partial_\nu F^{\nu\mu}=\xi^\mu.\]</p>
+          <p>This potential is one of the mathematical tools used to express conserved charges in terms of curvature on a flat background.</p>
+          <p>Energy, linear momentum, angular momentum, and center-of-mass charges are treated within a common approach.</p>
+          <p>The resulting expressions are checked against known spacetime solutions such as Schwarzschild and Kerr.</p>
+          <p>The result is a different geometric representation of known total conserved charges, rather than the definition of a new kind of energy.</p>
+          <h4>The geometric definition of energy in Altaş and Tekin's work</h4>
+          <p>Emel Altaş and Bayram Tekin's work from 2018 to 2026 forms a broader line of research centered on the geometric definition of conserved gravitational charges.</p>
+          <p>This work covers more than the calculation of energy and angular momentum. It also considers the validity of linearized field equations, asymptotic symmetries, Hamiltonian formalism, and the consistency of modified gravity theories.</p>
+          <h5>Linearization instability</h5>
+          <p>The 2018 paper <a href="https://doi.org/10.1103/PhysRevD.97.024028" target="_blank" rel="noopener"><em>Linearization Instability for Generic Gravity in AdS</em></a> concerns the validity of perturbation methods in general theories of gravity.</p>
+          <p>A perturbation around a background metric can be written as</p>
+          <p>\[g_{\mu\nu}=\bar g_{\mu\nu}+\varepsilon h_{\mu\nu}+O(\varepsilon^2),\]</p>
+          <p>where \(\bar g_{\mu\nu}\) is a known solution and \(h_{\mu\nu}\) a first-order perturbation.</p>
+          <p>Not every perturbation satisfying the linearized field equations must correspond to a family of solutions of the full nonlinear field equations.</p>
+          <p>Linearization instability concerns this mismatch between the two levels.</p>
+          <p>Additional constraints can appear on solutions of the linearized equations, particularly in critical gravity theories and backgrounds with symmetries.</p>
+          <h5>New formulas for conserved charges in AdS spacetimes</h5>
+          <p>The 2019 paper <a href="https://doi.org/10.1103/PhysRevD.99.044026" target="_blank" rel="noopener"><em>Conserved Charges in AdS: A New Formula</em></a> develops an expression for conserved charges in asymptotically AdS spacetimes based directly on the curvature tensor.</p>
+          <p>The approach uses the linearized Riemann tensor, allowing charges such as mass and angular momentum to be calculated from the asymptotic curvature of spacetime.</p>
+          <p>The method was verified by applying it to Kerr–AdS black holes.</p>
+          <p><a href="https://doi.org/10.1103/PhysRevD.99.044016" target="_blank" rel="noopener"><em>New Approach to Conserved Charges of Generic Gravity in AdS Spacetimes</em></a>, published the same year, extends the method to more general theories of gravity.</p>
+          <p>It uses a divergence-free four-index curvature tensor to obtain a geometric construction of conserved charges.</p>
+          <p>These two papers are among the direct mathematical precursors of the \(P\) tensor and the curvature-flux method used in the seminar.</p>
+          <h5>Nonstationary energy</h5>
+          <p>The 2020 paper <a href="https://doi.org/10.1103/PhysRevD.101.024035" target="_blank" rel="noopener"><em>Nonstationary Energy in General Relativity</em></a> studies a geometric quantity related to nonstationary spacetime.</p>
+          <p>A stationary spacetime can possess time-translation symmetry, whereas a dynamic spacetime need not.</p>
+          <p>Using the time-evolution equations of general relativity, the paper defines an integral for studying nonstationary geometries.</p>
+          <p>The integral vanishes for stationary solutions and, under certain conditions, can be related to Dain's geometric invariant.</p>
+          <p>This quantity differs from total ADM energy. Its purpose is to study departures from stationarity mathematically.</p>
+          <h5>Hamiltonian structure in general f(Riemann) theories</h5>
+          <p>The 2024 paper <a href="https://arxiv.org/abs/2405.12037" target="_blank" rel="noopener"><em>Constraints and Time Evolution in Generic f(Riemann) Gravity</em></a> studies the Hamiltonian structure of more general curvature theories.</p>
+          <p>Beyond the Einstein–Hilbert action, one can consider theories in which the Lagrangian density depends on general functions of the Riemann tensor:</p>
+          <p>\[S=\int d^nx\,\sqrt{-g}\,f(R_{\mu\nu\rho\sigma}).\]</p>
+          <p>In these theories, the constraint equations, canonical structure, and time evolution must be determined alongside the field equations.</p>
+          <p>The paper develops a Hamiltonian analysis of general \(f(\mathrm{Riemann})\) gravity theories.</p>
+          <p>This framework is significant for studying the relationship between conserved charges and the canonical structure of field equations in more general theories.</p>
+          <h5>Vanishing conserved charges in Cotton gravity</h5>
+          <p>The 2025 paper <a href="https://arxiv.org/abs/2411.02132" target="_blank" rel="noopener"><em>Vanishing of Conserved Charges in Cotton Gravity</em></a> studies conserved charges in a modified theory called Cotton gravity.</p>
+          <p>The theory's fundamental field equations contain the Cotton tensor.</p>
+          <p>The analysis finds physically problematic results, including vanishing conserved charges for geometries distinct from the vacuum.</p>
+          <p>This raises the issue of how the mass and angular momentum parameters appearing in solutions should be interpreted physically.</p>
+          <p>In this context, conserved charges are mathematical tools for investigating the consistency of modified gravity theories as well as quantities to be calculated.</p>
+          <h5>Consistency of conformal Killing gravity</h5>
+          <p>The 2025 paper <a href="https://doi.org/10.1103/PhysRevD.111.064083" target="_blank" rel="noopener"><em>Consistency Problems of Conformal Killing Gravity</em></a> examines the field equations and physical content of conformal Killing gravity.</p>
+          <p>The existence of Schwarzschild-like solutions in the theory does not mean that their parameters can automatically be identified with standard conserved charges.</p>
+          <p>A central question is whether a consistent relationship can be established between geometric parameters of solutions and physical conserved charges.</p>
+          <p>Such problems show the importance of definitions of energy and momentum in modified gravity theories.</p>
+          <h5>A unified expression for conserved charges as curvature fluxes</h5>
+          <p>The 2026 paper <a href="https://arxiv.org/abs/2607.25646" target="_blank" rel="noopener"><em>Conserved Gravitational Charges as Curvature Fluxes</em></a> extends earlier curvature-based approaches to asymptotically flat spacetimes.</p>
+          <p>The inability to apply the AdS formulas directly to a flat background by taking the cosmological constant to zero requires a different mathematical structure.</p>
+          <p>Antisymmetric Killing potentials are used for this purpose.</p>
+          <p>As a result, ADM energy-momentum and, under suitable asymptotic conditions, the other conserved Poincaré charges are expressed as surface fluxes of linearized curvature tensors.</p>
+          <p>The curvature-based approach developed for AdS geometries in the 2019 papers is thereby brought into a broader geometric framework in the 2026 work.</p>
+          <p>Two problems stand out in this line of research: the geometric definition of conserved gravitational charges and the physical consistency of these definitions across gravity theories.</p>
+          <p>The first is related to curvature tensors, Killing symmetries, and surface integrals; the second to linearization instability, Hamiltonian structure, and modified field equations.</p>
+          <h4>Conclusion</h4>
+          <p>In general relativity, the geometry of spacetime does more than determine the motion of particles. It also plays a fundamental role in defining physical quantities such as energy, momentum, and angular momentum.</p>
+          <p>Local energy density must nevertheless be distinguished from total conserved energy. The ability to calculate total energy from asymptotic geometric data does not mean that a coordinate-independent gravitational energy density can be defined at every point in spacetime.</p>
+          <p>Altaş and Tekin's work shows that the definition of conserved charges is connected to the physical interpretation of gravity theories as well as mathematical reformulation.</p>
+          <p>In particular, the relationships among Riemann curvature, the \(P\) tensor, Bianchi identities, Killing symmetries, and Hamiltonian boundary terms form an important research area in the applications of differential geometry to gravity.</p>
+          <p>A common thread among the seminar topics is the definition of physical conservation laws using geometric structures.</p>
+          <p><strong>Matter, geometry, symmetry and conserved quantities.</strong></p>
+          <hr>
+          <h4>References</h4>
+          <h5>Seminar and main paper</h5>
+          <ol>
+            <li>Bayram Tekin, <a href="https://researchseminars.org/talk/METU_Math/18/" target="_blank" rel="noopener">METU Mathematics Seminar, October 1, 2026</a>.</li>
+            <li>E. Altaş and B. Tekin, <a href="https://arxiv.org/abs/2607.25646" target="_blank" rel="noopener"><em>Conserved Gravitational Charges as Curvature Fluxes</em></a>, 2026.</li>
+          </ol>
+          <h5>Work by Altaş and Tekin</h5>
+          <ol start="3">
+            <li>E. Altaş and B. Tekin, <a href="https://doi.org/10.1103/PhysRevD.97.024028" target="_blank" rel="noopener"><em>Linearization Instability for Generic Gravity in AdS</em></a>, Physical Review D 97, 024028 (2018).</li>
+            <li>E. Altaş and B. Tekin, <a href="https://doi.org/10.1103/PhysRevD.99.044026" target="_blank" rel="noopener"><em>Conserved Charges in AdS: A New Formula</em></a>, Physical Review D 99, 044026 (2019).</li>
+            <li>E. Altaş and B. Tekin, <a href="https://doi.org/10.1103/PhysRevD.99.044016" target="_blank" rel="noopener"><em>New Approach to Conserved Charges of Generic Gravity in AdS Spacetimes</em></a>, Physical Review D 99, 044016 (2019).</li>
+            <li>E. Altaş and B. Tekin, <a href="https://doi.org/10.1103/PhysRevD.101.024035" target="_blank" rel="noopener"><em>Nonstationary Energy in General Relativity</em></a>, Physical Review D 101, 024035 (2020).</li>
+            <li>E. Altaş and B. Tekin, <a href="https://arxiv.org/abs/2405.12037" target="_blank" rel="noopener"><em>Constraints and Time Evolution in Generic f(Riemann) Gravity</em></a>, 2024.</li>
+            <li>E. Altaş and B. Tekin, <a href="https://arxiv.org/abs/2411.02132" target="_blank" rel="noopener"><em>Vanishing of Conserved Charges in Cotton Gravity</em></a>, 2025.</li>
+            <li>E. Altaş and B. Tekin, <a href="https://doi.org/10.1103/PhysRevD.111.064083" target="_blank" rel="noopener"><em>Consistency Problems of Conformal Killing Gravity</em></a>, Physical Review D 111, 064083 (2025).</li>
+          </ol>
+          <h5>Foundational literature</h5>
+          <ol start="10">
+            <li>R. Arnowitt, S. Deser, and C. W. Misner, <em>The Dynamics of General Relativity</em>, 1962.</li>
+            <li>T. Regge and C. Teitelboim, <em>Role of Surface Integrals in the Hamiltonian Formulation of General Relativity</em>, 1974.</li>
+            <li>R. M. Wald, <em>General Relativity</em>, University of Chicago Press, 1984.</li>
+          </ol>
+        </div>
+      </details>
+
       <details id="uzay-zaman-duzenliligi" class="academic-accordion" data-aos="fade-up" aria-labelledby="uzay-zaman-duzenliligi-title">
         <summary id="uzay-zaman-duzenliligi-title" class="academic-accordion__summary">
           <span class="academic-accordion__title">Paper Review: Black Holes, Cosmology and the Regularity of Spacetime</span>
