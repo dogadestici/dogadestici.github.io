@@ -1,10 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" role="img" aria-labelledby="title">
-  <title id="title">Mathematics and shared infrastructure</title>
-  <rect width="1000" height="440" fill="#242d32"/>
-  <g fill="none" stroke="#a9c2b6" stroke-width="2" opacity=".65">
-    <circle cx="500" cy="220" r="155"/><circle cx="500" cy="220" r="110"/>
-    <path d="M345 220h310M500 65v310M390 110l220 220M610 110 390 330"/>
-    <path d="M230 332 390 110 610 110 770 332Z" opacity=".55"/>
-  </g>
-  <g fill="#e4e8d9"><circle cx="500" cy="220" r="13"/><circle cx="390" cy="110" r="8"/><circle cx="610" cy="110" r="8"/><circle cx="230" cy="332" r="8"/><circle cx="770" cy="332" r="8"/></g>
+  <title id="title">Leiden Declaration on AI and Mathematics</title>
+  <rect width="1000" height="440" fill="#111111"/>
+  <rect x="72" y="68" width="54" height="5" fill="#d34a42"/>
+  <text x="72" y="155" fill="#f4f2ee" font-family="Georgia, 'Times New Roman', serif" font-size="70">Leiden Declaration</text>
+  <text x="72" y="230" fill="#f4f2ee" font-family="Georgia, 'Times New Roman', serif" font-size="55">on AI and Mathematics</text>
+  <line x1="72" y1="306" x2="928" y2="306" stroke="#555" stroke-width="1"/>
+  <text x="72" y="354" fill="#d34a42" font-family="Arial, sans-serif" font-size="16" letter-spacing="4">MATHEMATICS / AI / PUBLIC FUTURE</text>
 </svg>

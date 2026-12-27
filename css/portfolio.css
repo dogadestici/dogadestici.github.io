@@ -51,3 +51,5 @@ body{background-attachment:scroll}.hero,.projects,.contact{background-attachment
 @media (max-width: 1024px) and (orientation: portrait) {
   .cosmos { background-position: center, 90% center; }
 }
+
+.ai-disclosure{margin:0;padding:0 0 24px;color:#aaa;font:11px/1.5 Arial,sans-serif}
