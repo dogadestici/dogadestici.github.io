@@ -6,3 +6,12 @@
 .blog-card-body > a::after{content:"";position:absolute;inset:0}
 .blog-card .blog-image-credit a{position:relative;z-index:1}
 .blog-card:focus-within{outline:2px solid currentColor;outline-offset:3px}
+
+/* Keep the full text visible on the illustrated article covers. */
+.blog-card img[src$="leiden-public.svg"],
+.blog-card img[src$="bilimler-koyu.svg"],
+.blog-card img[src$="bilimler-koyu-en.svg"]{
+  height:auto;
+  aspect-ratio:25 / 11;
+  object-fit:contain;
+}

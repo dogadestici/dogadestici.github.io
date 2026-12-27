@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" role="img" aria-labelledby="title">
   <title id="title">Leiden Declaration on AI and Mathematics</title>
-  <rect width="1000" height="440" fill="#111111"/>
+  <rect width="1000" height="440" fill="#080808"/>
   <rect x="72" y="68" width="54" height="5" fill="#d34a42"/>
   <text x="72" y="155" fill="#f4f2ee" font-family="Georgia, 'Times New Roman', serif" font-size="70">Leiden Declaration</text>
   <text x="72" y="230" fill="#f4f2ee" font-family="Georgia, 'Times New Roman', serif" font-size="55">on AI and Mathematics</text>
