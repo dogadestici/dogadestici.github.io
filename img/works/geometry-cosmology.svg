@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" role="img" aria-labelledby="title desc">
+  <title id="title">Geometry, gravity and cosmology</title>
+  <desc id="desc">A network of curved lines, orbital rings and points suggesting spacetime geometry.</desc>
+  <defs>
+    <radialGradient id="bg" cx="66%" cy="45%" r="75%"><stop stop-color="#34485a"/><stop offset="1" stop-color="#111a25"/></radialGradient>
+    <radialGradient id="glow"><stop stop-color="#e8c492" stop-opacity=".85"/><stop offset="1" stop-color="#e8c492" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1000" height="440" fill="url(#bg)"/>
+  <circle cx="665" cy="214" r="145" fill="url(#glow)" opacity=".17"/>
+  <g fill="none" stroke="#c9d8dc" stroke-width="1" opacity=".25">
+    <path d="M-20 75 Q250 95 430 122 T1020 55"/><path d="M-20 115 Q250 130 430 155 T1020 93"/><path d="M-20 155 Q250 162 430 185 T1020 131"/><path d="M-20 195 Q270 197 450 216 T1020 169"/><path d="M-20 235 Q270 230 450 247 T1020 207"/><path d="M-20 275 Q270 263 450 278 T1020 245"/><path d="M-20 315 Q270 297 450 310 T1020 283"/><path d="M-20 355 Q270 333 450 343 T1020 321"/><path d="M-20 395 Q270 370 450 375 T1020 359"/>
+    <path d="M100 -20 Q170 205 120 460"/><path d="M220 -20 Q270 200 240 460"/><path d="M340 -20 Q375 200 370 460"/><path d="M460 -20 Q480 200 500 460"/><path d="M580 -20 Q580 200 625 460"/><path d="M700 -20 Q680 200 750 460"/><path d="M820 -20 Q780 200 875 460"/><path d="M940 -20 Q880 200 1000 460"/>
+  </g>
+  <g fill="none" stroke="#e9c79b"><ellipse cx="665" cy="214" rx="244" ry="89" transform="rotate(-22 665 214)" opacity=".75"/><ellipse cx="665" cy="214" rx="157" ry="157" opacity=".42"/><circle cx="665" cy="214" r="73" opacity=".35"/></g>
+  <circle cx="665" cy="214" r="8" fill="#f2d4a8"/><circle cx="844" cy="139" r="4" fill="#f2d4a8"/><circle cx="518" cy="215" r="3" fill="#d6e2e1"/>
+  <path d="M60 61h70 M60 61v70 M940 379h-70 M940 379v-70" fill="none" stroke="#e7caa6" opacity=".55"/>
+  <g fill="#e5ecea" font-family="Georgia,serif"><text x="62" y="356" font-size="20" letter-spacing="3">GEOMETRY</text><text x="62" y="387" font-size="14" letter-spacing="2.5" opacity=".75">GRAVITY / COSMOLOGY</text></g>
+</svg>

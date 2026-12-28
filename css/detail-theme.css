@@ -31,3 +31,9 @@ body .back-btn.blog-article-back:focus-visible { outline: 2px solid var(--text);
 @media (max-width: 700px) { body .back-btn.blog-article-back { top: calc(65px + 10px); } }
 
 .academic-info-container.article-view > #tempest .section-title-sub { text-align: left !important; }
+
+/* Display equations remain centered and can scroll independently on narrow screens. */
+.seminar-notes .seminar-equation{max-width:100%;overflow-x:auto;overflow-y:hidden;text-align:center;margin:1.3em 0;-webkit-overflow-scrolling:touch}
+.seminar-notes .seminar-equation mjx-container[display="true"]{margin:0 auto!important;min-width:max-content}
+.seminar-notes li{overflow-wrap:anywhere}
+@media(max-width:700px){.seminar-notes{text-align:left}.seminar-notes .seminar-equation{font-size:.95em}}

@@ -213,6 +213,568 @@
         </div>
       </details>
 
+      <details id="yaghoub-heydarzade-seminer" class="academic-accordion" data-aos="fade-up" aria-labelledby="yaghoub-heydarzade-seminer-title">
+        <summary id="yaghoub-heydarzade-seminer-title" class="academic-accordion__summary"><span class="academic-accordion__title">Geometry, Gravity and Cosmology</span></summary>
+        <div class="academic-accordion__content text-block seminar-notes" data-aos="fade-up">
+          <p><strong>Yaghoub Heydarzade | Ankara University, Pop Physics Seminars | 5 November 2026</strong></p><p><em>Geometry, Gravity, and Cosmology: Exact Solutions and Modified Theories of Gravity</em></p>
+          <p>With general relativity, space and time ceased to be a fixed background on which physical events take place. Spacetime itself became dynamical. Matter and energy affect its geometry, while the resulting geometry determines the motion of matter and light.</p>
+          <p>This raises a problem that is as interesting mathematically as it is physically. On one side are tensors representing matter and energy; on the other are geometric structures built from the metric and curvature. Einstein’s equations connect the two. What happens when we change that relationship? Can different field equations allow geometries unlike familiar black holes or standard cosmological models?</p>
+          <p>Much of Yaghoub Heydarzade’s seminar revolved around these questions. Cosmological models, modified gravity, black holes and wormholes may seem like separate subjects, but a similar method appears in each: first identify the symmetries of spacetime, then study field equations and solutions compatible with them.</p>
+          <p>These notes expand on the seminar with related research. They are not a verbatim transcript.</p>
+          <h4>1. The relationship between matter and geometry</h4>
+          <p>At the heart of general relativity are Einstein’s field equations:</p>
+          <div class="seminar-equation">\[
+G_{\mu\nu}+\Lambda g_{\mu\nu}
+=
+\frac{8\pi G}{c^4}T_{\mu\nu}.
+\]</div>
+          <p>The left-hand side contains terms describing spacetime geometry; the right-hand side contains the energy-momentum tensor, representing the distribution of matter and energy.</p>
+          <p>The Einstein tensor is defined by</p>
+          <div class="seminar-equation">\[
+G_{\mu\nu}
+=
+R_{\mu\nu}-\frac12 Rg_{\mu\nu}
+\]</div>
+          <p>where \(R_{\mu\nu}\) is the Ricci tensor and \(R\) the Ricci scalar. Both contain curvature information obtained from the metric and its associated connection.</p>
+          <p>Mathematically, this is a nonlinear system of differential equations whose unknown is the metric tensor. Given a matter distribution and suitable initial or boundary conditions, we look for geometries satisfying the equations.</p>
+          <p>Finding the metric is not the end of the problem: we must also study how particles and light move within it. The motion of a free particle is determined by the geodesic equation:</p>
+          <div class="seminar-equation">\[
+\frac{d^2x^\mu}{d\tau^2}
++
+\Gamma^\mu_{\alpha\beta}
+\frac{dx^\alpha}{d\tau}
+\frac{dx^\beta}{d\tau}
+=0.
+\]</div>
+          <p>Matter and geometry thus have a two-way relationship. Matter and energy source the field equations, and the resulting geometry determines particle motion.</p>
+          <p>Curvature does not always correspond directly to local matter density. For example, in a black hole’s vacuum region,</p>
+          <div class="seminar-equation">\[
+T_{\mu\nu}=0
+\]</div>
+          <p>the Riemann curvature tensor need not vanish. A region without matter is therefore not necessarily flat spacetime.</p>
+          <h4>2. How do we choose the geometry of the universe?</h4>
+          <p>When applying general relativity to the whole universe, the first problem is choosing a starting point for its geometry.</p>
+          <p>A model accounting separately for every star, galaxy and galaxy cluster would be very complicated and would make large-scale behaviour difficult to understand. Instead, an averaged description is used on sufficiently large scales.</p>
+          <p>Standard cosmology makes two assumptions:</p>
+          <ul><li>The universe is homogeneous on large scales.</li><li>The universe is isotropic on large scales.</li></ul>
+          <p>Homogeneity means that physical properties are the same at different spatial points. Isotropy means that no spatial direction is preferred as seen from a given point.</p>
+          <p>The two are distinct. Imagine a space with a vector field of the same magnitude and direction everywhere. It can be spatially homogeneous, but the vectors select a direction, so it is not isotropic.</p>
+          <p>Mathematically these assumptions restrict the symmetries of spatial slices; physically they provide an approximation for studying the universe’s average large-scale behaviour. Cosmological geometries with these properties are described by the Friedmann–Lemaître–Robertson–Walker (FLRW) metric.</p>
+          <h4>3. The FLRW metric and scale factor</h4>
+          <p>In units where \(c=1\), the FLRW metric is</p>
+          <div class="seminar-equation">\[
+ds^2
+=
+-dt^2
++
+a^2(t)
+\left[
+\frac{dr^2}{1-kr^2}
++
+r^2(d\theta^2+\sin^2\theta\,d\phi^2)
+\right]
+\]</div>
+          <p>Here \(a(t)\) is the scale factor. Its time dependence corresponds to changes in spatial distances over time.</p>
+          <p>Consider two observers at fixed comoving coordinates. Their physical distance changes in proportion to the scale factor:</p>
+          <div class="seminar-equation">\[
+d_{\text{physical}}(t)
+=
+a(t)d_{\text{comoving}}.
+\]</div>
+          <p>If \(a(t)\) increases, their physical separation increases too.</p>
+          <p>The parameter \(k\) is related to the curvature of constant-time spatial slices:</p>
+          <div class="seminar-equation">\[
+k=
+\begin{cases}
++1, &amp; \text{positive curvature},\\
+0, &amp; \text{zero curvature},\\
+-1, &amp; \text{negative curvature}.
+\end{cases}
+\]</div>
+          <p>Curvature and topology are distinct. Curvature concerns local geometry, while topology carries different information about global structure. Spaces with the same local curvature can have different global topologies.</p>
+          <p>The Hubble parameter describes the expansion rate:</p>
+          <div class="seminar-equation">\[
+H(t)=\frac{\dot a(t)}{a(t)}.
+\]</div>
+          <p>Here</p>
+          <div class="seminar-equation">\[
+H&gt;0
+\]</div>
+          <p>corresponds to expansion, while</p>
+          <div class="seminar-equation">\[
+H&lt;0
+\]</div>
+          <p>corresponds to contraction.</p>
+          <p>To determine whether expansion is accelerating, we need the second derivative. If</p>
+          <div class="seminar-equation">\[
+\ddot a&gt;0
+\]</div>
+          <p>the expansion accelerates. This distinction matters: an expanding universe can have a decreasing expansion speed. Expansion alone does not imply accelerated expansion.</p>
+          <h4>4. The Friedmann equations</h4>
+          <p>Inserting the FLRW metric into Einstein’s equations gives the Friedmann equations, connecting the scale factor to the matter and energy content of the universe. The first is</p>
+          <div class="seminar-equation">\[
+H^2
+=
+\frac{8\pi G}{3}\rho
+-
+\frac{k}{a^2}
++
+\frac{\Lambda}{3}
+\]</div>
+          <p>and the second is</p>
+          <div class="seminar-equation">\[
+\frac{\ddot a}{a}
+=
+-\frac{4\pi G}{3}(\rho+3p)
++
+\frac{\Lambda}{3}
+\]</div>
+          <p>Here \(\rho\) is energy density, \(p\) pressure and \(\Lambda\) the cosmological constant.</p>
+          <p>The second equation shows that pressure as well as energy density contributes to cosmological evolution. This differs from Newtonian intuition: pressure is part of the energy-momentum tensor and therefore affects spacetime geometry.</p>
+          <p>Keeping the cosmological constant separate and setting \(\Lambda=0\), the condition for</p>
+          <div class="seminar-equation">\[
+\ddot a&gt;0
+\]</div>
+          <p>is</p>
+          <div class="seminar-equation">\[
+\rho+3p&lt;0
+\]</div>
+          <p>Suppose pressure and energy density obey</p>
+          <div class="seminar-equation">\[
+p=w\rho
+\]</div>
+          <p>where \(w\) is the equation-of-state parameter. If \(\rho&gt;0\), accelerated expansion requires</p>
+          <div class="seminar-equation">\[
+w&lt;-\frac13
+\]</div>
+          <p>Sufficiently negative pressure can therefore be associated with accelerating expansion. Much of the discussion of dark energy and modified gravity begins here.</p>
+          <h4>5. Dark energy and modified gravity</h4>
+          <p>There are different approaches to explaining accelerated expansion. One keeps Einstein’s equations and adds an energy component with suitable properties to the contents of the universe.</p>
+          <p>In the standard cosmological model the simplest candidate is the cosmological constant. Written as an effective fluid, it has</p>
+          <div class="seminar-equation">\[
+p_\Lambda=-\rho_\Lambda
+\]</div>
+          <p>Another approach asks whether gravity behaves differently on large scales from Einstein’s prediction. Here the geometric side of the field equations is modified.</p>
+          <p>For example, the Ricci scalar in the standard Einstein–Hilbert action can be replaced by a more general function of curvature, producing new geometric terms. Can such a change in geometry appear in cosmological equations as a new matter or energy component?</p>
+          <p>Under some conditions it can. This does not mean that a physical substance has been discovered: the equations can be rearranged to express geometric terms as an effective energy density and pressure. This distinction is important for understanding the geometric-fluid idea discussed in the seminar.</p>
+          <h4>6. What is a perfect fluid?</h4>
+          <p>Cosmology often models matter as a perfect fluid, whose energy-momentum tensor is</p>
+          <div class="seminar-equation">\[
+T_{\mu\nu}
+=
+(\rho+p)u_\mu u_\nu
++
+pg_{\mu\nu}
+\]</div>
+          <p>Here \(u^\mu\) is the fluid’s four-velocity, \(\rho\) its energy density and \(p\) its pressure.</p>
+          <p>In the local frame of an observer comoving with the fluid, the mixed-index tensor is</p>
+          <div class="seminar-equation">\[
+T^{\hat\mu}{}_{\hat\nu}
+=
+\operatorname{diag}(-\rho,p,p,p)
+\]</div>
+          <p>The three equal spatial pressure components indicate isotropy: radial and tangential pressures do not differ. “Perfect” has a technical meaning here: contributions such as viscosity and heat flux are absent.</p>
+          <p>The interesting point is that this tensor form need not arise from one particular matter model. FLRW symmetries already require suitable rank-two tensors to have this structure.</p>
+          <h4>7. How does symmetry determine a tensor’s form?</h4>
+          <p>A general symmetric rank-two tensor can have ten independent components in four dimensions. Spacetime symmetries constrain those components.</p>
+          <p>Consider the local frame of a comoving observer in an FLRW geometry. Isotropy forbids a preferred spatial direction. Nonzero time-space components could select such a direction, as could unequal spatial diagonal components. A tensor compatible with the symmetry must therefore take the form</p>
+          <div class="seminar-equation">\[
+X_{\hat\mu\hat\nu}
+=
+\begin{pmatrix}
+D(t)&amp;0&amp;0&amp;0\\
+0&amp;C(t)&amp;0&amp;0\\
+0&amp;0&amp;C(t)&amp;0\\
+0&amp;0&amp;0&amp;C(t)
+\end{pmatrix}
+\]</div>
+          <p>In a more coordinate-independent form,</p>
+          <div class="seminar-equation">\[
+X_{\mu\nu}
+=
+A(t)g_{\mu\nu}
++
+B(t)u_\mu u_\nu
+\]</div>
+          <p>Compare this with the perfect-fluid tensor:</p>
+          <div class="seminar-equation">\[
+T_{\mu\nu}
+=
+pg_{\mu\nu}
++
+(\rho+p)u_\mu u_\nu.
+\]</div>
+          <p>The two have the same tensor structure.</p>
+          <p>Before solving an equation, symmetry can already restrict the form of tensors appearing in its solutions. A problem that initially appears to have ten independent components can be expressed using two functions of time. Such results do more than shorten calculations: they also indicate which physical sources can be compatible with a given geometry.</p>
+          <h4>8. An effective perfect fluid in FLRW geometry</h4>
+          <p>Metin Gürses and Yaghoub Heydarzade’s “FLRW-Cosmology in Generic Gravity Theories” applies this symmetry argument to more general gravity theories. It considers a broad class of metric theories constructed from the curvature tensor and its derivatives and shows that their field equations on FLRW geometry can be reduced to an effective perfect-fluid form. Lovelock and \(F(R,\mathcal G)\) theories are among the examples.</p>
+          <p>Schematically, write the modified field equation as</p>
+          <div class="seminar-equation">\[
+G_{\mu\nu}
++
+\Lambda g_{\mu\nu}
++
+\mathcal E_{\mu\nu}
+=
+\kappa T_{\mu\nu}
+\]</div>
+          <p>where \(\mathcal E_{\mu\nu}\) represents geometric contributions added to the standard Einstein equation. Moving this term to the right gives</p>
+          <div class="seminar-equation">\[
+G_{\mu\nu}
++
+\Lambda g_{\mu\nu}
+=
+\kappa
+\left(
+T_{\mu\nu}
++
+T_{\mu\nu}^{\text{geom}}
+\right)
+\]</div>
+          <p>with</p>
+          <div class="seminar-equation">\[
+T_{\mu\nu}^{\text{geom}}
+=
+-\frac{1}{\kappa}\mathcal E_{\mu\nu}.
+\]</div>
+          <p>Under FLRW symmetry, this geometric contribution can also be written</p>
+          <div class="seminar-equation">\[
+T_{\mu\nu}^{\text{geom}}
+=
+(\rho_{\text{geom}}+p_{\text{geom}})u_\mu u_\nu
++
+p_{\text{geom}}g_{\mu\nu}
+\]</div>
+          <p>The added geometric terms are thus represented in the Friedmann equations through an effective energy density and pressure. “Effective” matters: a fluid form does not imply that these terms originate from an independent physical fluid. Different physical and geometric sources can share the same tensor structure.</p>
+          <h4>9. What does universality tell us?</h4>
+          <p>A common tensor form resulting from FLRW symmetry does not mean that different gravity theories have identical predictions. We can determine the general form</p>
+          <div class="seminar-equation">\[
+X_{\mu\nu}
+=
+A(t)g_{\mu\nu}
++
+B(t)u_\mu u_\nu
+\]</div>
+          <p>but how \(A(t)\) and \(B(t)\) are calculated depends on the theory and its field equations.</p>
+          <p>Different theories can yield different expansion histories, perturbations on the same background, stability conditions and observational predictions. What is universal is the tensor structure permitted by symmetry; its functions and physical solutions depend on the theory.</p>
+          <p>This distinction matters mathematically too. Determining the space to which an object belongs does not determine the object itself. Symmetry specifies the tensor’s allowed form; the field equations determine its coefficients.</p>
+          <p>Later work by Gürses and Heydarzade extends the analysis to theories containing scalar and vector fields under suitable symmetry conditions. These extra fields must themselves respect FLRW symmetry: a general vector field selecting a spatial direction, for example, can break isotropy.</p>
+          <h4>10. An example: \(f(R)\) theory</h4>
+          <p>One familiar modified-gravity example is \(f(R)\) theory. The Einstein–Hilbert action of general relativity contains the Ricci scalar \(R\); in \(f(R)\) theories it is replaced by a more general function of \(R\):</p>
+          <div class="seminar-equation">\[
+S
+=
+\frac{1}{2\kappa}
+\int d^4x\sqrt{-g}\,f(R)
++
+S_{\text{matter}}.
+\]</div>
+          <p>Varying with respect to the metric gives</p>
+          <div class="seminar-equation">\[
+f_R R_{\mu\nu}
+-
+\frac12 f g_{\mu\nu}
++
+\left(
+g_{\mu\nu}\Box-\nabla_\mu\nabla_\nu
+\right)f_R
+=
+\kappa T_{\mu\nu}
+\]</div>
+          <p>where</p>
+          <div class="seminar-equation">\[
+f_R=\frac{df}{dR}.
+\]</div>
+          <p>If we choose</p>
+          <div class="seminar-equation">\[
+f(R)=R
+\]</div>
+          <p>then</p>
+          <div class="seminar-equation">\[
+f_R=1
+\]</div>
+          <p>The derivatives of the constant vanish, the extra derivative terms disappear and Einstein’s equations are recovered.</p>
+          <p>For a more general \(f(R)\), new curvature-dependent terms appear. In FLRW geometry the Ricci scalar depends only on time:</p>
+          <div class="seminar-equation">\[
+R=R(t).
+\]</div>
+          <p>Thus \(f_R\) also depends on time. Tensors obtained from it can, provided they respect FLRW symmetry, be written using the same two basic tensors:</p>
+          <div class="seminar-equation">\[
+g_{\mu\nu}
+\qquad\text{and}\qquad
+u_\mu u_\nu.
+\]</div>
+          <p>This illustrates the general result: the field equations may become complicated, but symmetry limits their possible tensor forms in advance.</p>
+          <h4>11. Why study exact solutions?</h4>
+          <p>Writing down a gravity theory’s field equations is not enough to understand the spacetimes it permits. We must study their solutions.</p>
+          <p>An exact solution is a geometry, together with any accompanying matter fields, that analytically satisfies the chosen equations and stated assumptions. The process often starts with a symmetry assumption:</p>
+          <ul><li>The universe may be taken as homogeneous and isotropic.</li><li>A black hole’s surroundings may be taken as static and spherically symmetric.</li><li>Problems involving rotation may use axial symmetry.</li></ul>
+          <p>The symmetry restricts the metric components and the variables on which they depend, making the equations more manageable.</p>
+          <p>A metric alone does not give a complete physical understanding. Is there a curvature singularity or a horizon? How do geodesics behave? Are energy conditions satisfied? Is the solution stable under small perturbations? Does it have appropriate limits to known theories or solutions?</p>
+          <p>Each question reveals a different feature. The same metric can support separate problems in differential geometry, dynamical systems and physical interpretation.</p>
+          <h4>12. Black holes and static spherical symmetry</h4>
+          <p>One of general relativity’s best-known exact solutions is Schwarzschild’s:</p>
+          <div class="seminar-equation">\[
+ds^2
+=
+-\left(1-\frac{2M}{r}\right)dt^2
++
+\left(1-\frac{2M}{r}\right)^{-1}dr^2
++
+r^2d\Omega^2.
+\]</div>
+          <p>It describes the vacuum exterior of a non-rotating, uncharged, spherically symmetric body.</p>
+          <p>Some more general static, spherically symmetric solutions can be written</p>
+          <div class="seminar-equation">\[
+ds^2
+=
+-F(r)dt^2
++
+\frac{dr^2}{F(r)}
++
+r^2d\Omega^2
+\]</div>
+          <p>For a metric in this form, roots of \(F(r)\) help identify horizons under suitable conditions:</p>
+          <div class="seminar-equation">\[
+F(r)=0.
+\]</div>
+          <p>For Schwarzschild,</p>
+          <div class="seminar-equation">\[
+F(r)=1-\frac{2M}{r}
+\]</div>
+          <p>so</p>
+          <div class="seminar-equation">\[
+r=2M
+\]</div>
+          <p>A coordinate expression alone does not reveal every geometric property. A metric component apparently diverging at a point does not necessarily indicate a physical singularity.</p>
+          <p>The behaviour at \(r=2M\) can be removed with suitable coordinates. At \(r=0\), by contrast, curvature invariants diverge. This distinction shows why coordinate-dependent behaviour must be separated from a property of the geometry itself.</p>
+          <h4>13. Geodesics and the effective potential</h4>
+          <p>Understanding a black hole geometry requires more than finding horizons: we must study the motion of light and particles.</p>
+          <p>A static, spherically symmetric spacetime has time-translation and rotational symmetries. The associated conserved quantities are interpreted as energy and angular momentum. For a test particle moving in the equatorial plane, radial motion can be written</p>
+          <div class="seminar-equation">\[
+\dot r^2+V_{\text{eff}}(r)=E^2
+\]</div>
+          <p>where the effective potential is</p>
+          <div class="seminar-equation">\[
+V_{\text{eff}}(r)
+=
+F(r)
+\left(
+\varepsilon+\frac{L^2}{r^2}
+\right)
+\]</div>
+          <p>and</p>
+          <div class="seminar-equation">\[
+\varepsilon=
+\begin{cases}
+1, &amp; \text{massive particle},\\
+0, &amp; \text{lightlike particle}.
+\end{cases}
+\]</div>
+          <p>For a circular orbit, radial velocity must vanish and the effective potential must be stationary:</p>
+          <div class="seminar-equation">\[
+V_{\text{eff}}(r)=E^2,
+\qquad
+\frac{dV_{\text{eff}}}{dr}=0.
+\]</div>
+          <p>Stability depends on behaviour near that stationary point. Under suitable conditions, a local minimum corresponds to a stable circular orbit.</p>
+          <p>Because \(F(r)\) changes between gravity theories, so does the effective potential. Circular orbits may occur at different radii or disappear altogether. Geodesics therefore help compare observational as well as geometric consequences of spacetime solutions.</p>
+          <h4>14. Cotton theory and anisotropic matter</h4>
+          <p>One modified-gravity approach discussed in the seminar was Cotton theory. The Cotton tensor is a rank-three tensor derived from curvature-related structures. The field equations in Cotton theory differ from the rank-two structure of Einstein’s equations.</p>
+          <p>In “Nonvacuum Solutions in Cotton Theory”, Serkan Doruk Hazinedar, Yaghoub Heydarzade and Maryam Ranjbar study nonvacuum solutions, especially anisotropic matter sources and associated black hole geometries.</p>
+          <p>For a spherically symmetric source, the energy-momentum tensor can be written</p>
+          <div class="seminar-equation">\[
+T^\mu{}_\nu
+=
+\operatorname{diag}
+(-\rho,p_r,p_t,p_t)
+\]</div>
+          <p>where \(p_r\) is radial and \(p_t\) tangential pressure. Pressure is isotropic if</p>
+          <div class="seminar-equation">\[
+p_r=p_t
+\]</div>
+          <p>and matter is anisotropic when</p>
+          <div class="seminar-equation">\[
+p_r\neq p_t
+\]</div>
+          <p>This distinction affects solutions of the field equations and thus the metric functions. Changes in the metric can in turn alter horizons, geodesics and curvature properties.</p>
+          <p>A new family of solutions does not establish observational confirmation of a theory. Exact solutions first help us understand which geometries the theory permits mathematically.</p>
+          <h4>15. Regular black holes and the central singularity</h4>
+          <p>To understand the centre of Schwarzschild geometry, consider a curvature invariant, the Kretschmann scalar:</p>
+          <div class="seminar-equation">\[
+K
+=
+R_{\mu\nu\rho\sigma}R^{\mu\nu\rho\sigma}.
+\]</div>
+          <p>For the Schwarzschild solution,</p>
+          <div class="seminar-equation">\[
+K=\frac{48M^2}{r^6}
+\]</div>
+          <p>so \(K\) diverges as</p>
+          <div class="seminar-equation">\[
+r\rightarrow 0
+\]</div>
+          <p>Since this is a scalar, its divergence cannot be removed by changing coordinates. The situation at \(r=0\) therefore differs from the coordinate behaviour at \(r=2M\).</p>
+          <p>Some black hole models seek geometries without this central singularity. The metric function can be written</p>
+          <div class="seminar-equation">\[
+F(r)=1-\frac{2m(r)}{r}
+\]</div>
+          <p>If, near the centre,</p>
+          <div class="seminar-equation">\[
+m(r)\sim Cr^3
+\]</div>
+          <p>then</p>
+          <div class="seminar-equation">\[
+F(r)\sim 1-2Cr^2
+\]</div>
+          <p>This may indicate a de Sitter-like geometry near the centre. The aim is to find solutions that behave like black holes far away but whose curvature invariants do not diverge at the centre.</p>
+          <p>This behaviour of \(F(r)\) alone does not establish regularity of the entire spacetime. Other curvature invariants, extendibility of geodesics and global properties must also be examined. The problem helps clarify how black hole singularities depend on field equations and assumptions about matter.</p>
+          <h4>16. Wormholes and throat geometry</h4>
+          <p>Wormholes are studied as solutions forming geometric connections between different regions of spacetime. A commonly used metric for a static, spherically symmetric wormhole is the Morris–Thorne metric:</p>
+          <div class="seminar-equation">\[
+ds^2
+=
+-e^{2\Phi(r)}dt^2
++
+\frac{dr^2}{1-b(r)/r}
++
+r^2d\Omega^2
+\]</div>
+          <p>Here \(\Phi(r)\) is the redshift function and \(b(r)\) the shape function. The throat at \(r=r_0\) satisfies</p>
+          <div class="seminar-equation">\[
+b(r_0)=r_0
+\]</div>
+          <p>This equality alone is insufficient for traversability. Further conditions include suitable flaring of the geometry near the throat and the absence of horizon-forming behaviour. One Morris–Thorne flare-out condition is</p>
+          <div class="seminar-equation">\[
+b&#x27;(r_0)&lt;1
+\]</div>
+          <p>In general relativity, examining these conditions together with the field equations gives an important result: under standard static traversable-wormhole assumptions, the null energy condition is violated at the throat.</p>
+          <p>The radial null energy condition is</p>
+          <div class="seminar-equation">\[
+\rho+p_r\geq 0
+\]</div>
+          <p>whereas at the throat one obtains</p>
+          <div class="seminar-equation">\[
+\rho+p_r&lt;0
+\]</div>
+          <p>This is often described as “exotic matter”: source behaviour that fails to satisfy certain energy conditions.</p>
+          <p>Negative pressure and negative energy density are distinct. Even with positive energy density, sufficiently negative radial pressure can yield</p>
+          <div class="seminar-equation">\[
+\rho+p_r&lt;0
+\]</div>
+          <p>Thus the sign of \(\rho\) alone is insufficient when examining energy conditions.</p>
+          <h4>17. Dynamical wormholes in \(f(R,T)\) theory</h4>
+          <p>Modified gravity changes the relationship between matter and geometry, allowing energy conditions for wormhole solutions to be reconsidered. In \(f(R,T)\) gravity, the action depends on both the Ricci scalar and the trace of the energy-momentum tensor:</p>
+          <div class="seminar-equation">\[
+S
+=
+\frac{1}{2\kappa}
+\int d^4x\sqrt{-g}\,f(R,T)
++
+S_{\text{matter}}.
+\]</div>
+          <p>Here</p>
+          <div class="seminar-equation">\[
+T=g^{\mu\nu}T_{\mu\nu}
+\]</div>
+          <p>is that trace. For an anisotropic source,</p>
+          <div class="seminar-equation">\[
+T^\mu{}_\nu
+=
+\operatorname{diag}(-\rho,p_r,p_t,p_t)
+\]</div>
+          <p>so</p>
+          <div class="seminar-equation">\[
+T=-\rho+p_r+2p_t
+\]</div>
+          <p>Yaghoub Heydarzade and Maryam Ranjbar’s “Dynamical Wormhole Solutions in \(f(R,T)\) Gravity” studies time-dependent solutions in this framework, examining throat geometry and energy conditions for different equations of state and parameter ranges.</p>
+          <p>Unlike the static case, a dynamical wormhole metric may include a time-dependent scale factor. Schematically, one might consider</p>
+          <div class="seminar-equation">\[
+ds^2
+=
+-e^{2\Phi(t,r)}dt^2
++
+a^2(t)
+\left[
+\frac{dr^2}{1-b(r)/r}
++
+r^2d\Omega^2
+\right]
+\]</div>
+          <p>The throat’s physical scale can then change with time, and time derivatives add contributions to the field equations. An energy-condition calculation for a static wormhole cannot simply be transferred to a dynamical one.</p>
+          <p>Modified theories also require distinguishing ordinary matter from the effective source:</p>
+          <div class="seminar-equation">\[
+G_{\mu\nu}
+=
+\kappa T_{\mu\nu}^{\text{eff}}.
+\]</div>
+          <p>The effective tensor includes geometric contributions as well as ordinary matter. Thus in some models ordinary matter can satisfy the energy conditions while the effective source violates them.</p>
+          <p>Such a solution does not mean wormholes have been observed; nor does its existence automatically establish stability. These questions require separate investigation.</p>
+          <h4>18. Cosmological singularities and alternative beginnings</h4>
+          <p>In some standard cosmological solutions, the scale factor approaches zero into the past:</p>
+          <div class="seminar-equation">\[
+a(t)\rightarrow 0.
+\]</div>
+          <p>Energy density and curvature invariants may diverge, indicating a problem with extending the classical solution backwards.</p>
+          <p>Not every model must have the same initial behaviour. In a bouncing universe, contraction reaches a nonzero minimum scale and is followed by expansion. Typical local conditions at the bounce \(t=t_b\) are</p>
+          <div class="seminar-equation">\[
+H(t_b)=0,
+\qquad
+\dot H(t_b)&gt;0
+\]</div>
+          <p>Another approach considers a universe approximately static in the past that later enters an expanding phase. These are called emergent-universe models. Heydarzade’s work on conformal Weyl gravity also examines cosmological singularities and the stability of the Einstein static universe.</p>
+          <p>Stability matters: a solution may exist mathematically, yet a small change around it can make the system depart from its initial behaviour. For example, write</p>
+          <div class="seminar-equation">\[
+a(t)=a_0(t)+\delta a(t)
+\]</div>
+          <p>where \(a_0(t)\) is the background solution and \(\delta a(t)\) a small perturbation. Examining the field equations to first order shows whether \(\delta a(t)\) grows over time. Stability against a homogeneous scale-factor perturbation, however, does not establish stability against all spatial perturbations.</p>
+          <p>Finding a nonsingular solution and obtaining a physically suitable, stable cosmological model are different stages.</p>
+          <h4>19. Inhomogeneous cosmological models</h4>
+          <p>FLRW geometry is an average model of the large-scale universe. To study galaxies, stars and black holes, we must move beyond exact homogeneity.</p>
+          <p>Consider a central mass in an expanding universe. The geometry may depend on both time and distance from the centre:</p>
+          <div class="seminar-equation">\[
+g_{\mu\nu}=g_{\mu\nu}(t,r).
+\]</div>
+          <p>Such models study the relationship between cosmological expansion and local gravitational fields. McVittie geometry is one example, modelling a central mass in an expanding cosmological background. Vaidya geometry describes a different situation: time-dependent geometries containing radiation or matter flux in a null direction.</p>
+          <p>With a suitable null coordinate, a generalized Vaidya metric can be written</p>
+          <div class="seminar-equation">\[
+ds^2
+=
+-\left(1-\frac{2M(u,r)}{r}\right)du^2
++
+2\,du\,dr
++
+r^2d\Omega^2
+\]</div>
+          <p>Here \(u\) is a null coordinate; \(M(u,r)\) can depend on both time and radius.</p>
+          <p>Horizons also require care. An event horizon depends on the entire future causal structure of spacetime, whereas an apparent horizon is defined in relation to the behaviour of light rays on a chosen spatial slice.</p>
+          <p>Gürses and Heydarzade’s work on inhomogeneous cosmological models addresses such questions within spherically symmetric solutions, including different cosmological limits and singularity behaviours.</p>
+          <h4>20. Superposition of two FLRW geometries</h4>
+          <p>Einstein’s equations are nonlinear. Knowing two separate solutions therefore does not generally allow us to obtain another by simply adding them.</p>
+          <p>For a linear differential equation, if \(f_1\) and \(f_2\) are solutions, then with suitable coefficients</p>
+          <div class="seminar-equation">\[
+f=c_1f_1+c_2f_2
+\]</div>
+          <p>may also be a solution. In Einstein’s equations, metric components and their derivatives combine nonlinearly, so this method cannot be directly applied. Nevertheless, more general superposition structures can exist in special solution families.</p>
+          <p>“Superposition of FLRW Universes” by Metin Gürses, Yaghoub Heydarzade and Bayram Tekin provides an example: it constructs a nonlinear structure associated with two FLRW geometries. The solution is generally inhomogeneous, but can approach different FLRW geometries in certain early- and late-time limits, linking two homogeneous cosmological behaviours through an inhomogeneous geometry.</p>
+          <p>The mathematical interest is that superposition does not disappear entirely in a nonlinear system, but takes a form different from the familiar linear case. Homogeneity need not persist throughout the evolution: limiting solutions may be homogeneous even when the intermediate geometry is not.</p>
+          <h4>21. Symmetry, geometry and physical interpretation</h4>
+          <p>One theme connecting the seminar’s topics was the role of symmetry in field equations. FLRW homogeneity and isotropy restrict tensor forms; spherical symmetry allows black hole and wormhole metrics to be expressed with fewer functions; time-translation and rotational symmetries provide conserved quantities for geodesic motion.</p>
+          <p>Symmetry does not determine every feature of the physical problem. Gravity theories with the same symmetry can have different field equations and solutions, and finding a solution does not by itself establish its suitability regarding singularities, energy conditions or stability.</p>
+          <p>The process often starts by specifying a geometric structure and field equations, then finding solutions and separately examining the physical and geometric properties of the resulting spacetimes.</p>
+          <p>This is also where cosmological models, black holes and wormholes meet. Although the systems differ, the central question remains: given a matter content and field equations, what geometries can spacetime take?</p>
+          <h4>References</h4>
+          <ol><li>Metin Gürses and Yaghoub Heydarzade, “FLRW-Cosmology in Generic Gravity Theories”, The European Physical Journal C, 80, 1061, 2020. <a href="https://doi.org/10.1140/epjc/s10052-020-08641-0" target="_blank" rel="noopener">https://doi.org/10.1140/epjc/s10052-020-08641-0</a></li>
+            <li>Metin Gürses and Yaghoub Heydarzade, “FLRW-Cosmology in Scalar-Vector-Tensor Theories of Gravity”. <a href="https://arxiv.org/abs/2602.14808" target="_blank" rel="noopener">https://arxiv.org/abs/2602.14808</a></li>
+            <li>Metin Gürses, Yaghoub Heydarzade and Bayram Tekin, “Superposition of FLRW Universes”, Journal of Cosmology and Astroparticle Physics, 2020. <a href="https://arxiv.org/abs/2002.00398" target="_blank" rel="noopener">https://arxiv.org/abs/2002.00398</a></li>
+            <li>Metin Gürses and Yaghoub Heydarzade, “New Classes of Spherically Symmetric, Inhomogeneous Cosmological Models”, Physical Review D, 100, 064048, 2019. <a href="https://doi.org/10.1103/PhysRevD.100.064048" target="_blank" rel="noopener">https://doi.org/10.1103/PhysRevD.100.064048</a></li>
+            <li>Serkan Doruk Hazinedar, Yaghoub Heydarzade and Maryam Ranjbar, “Nonvacuum Solutions in Cotton Theory”, Physical Review D, 111, 064011, 2025. <a href="https://doi.org/10.1103/PhysRevD.111.064011" target="_blank" rel="noopener">https://doi.org/10.1103/PhysRevD.111.064011</a></li>
+            <li>Yaghoub Heydarzade and Maryam Ranjbar, “Dynamical Wormhole Solutions in \(f(R,T)\) Gravity”. <a href="https://arxiv.org/abs/2504.17910" target="_blank" rel="noopener">https://arxiv.org/abs/2504.17910</a></li>
+            <li>Yaghoub Heydarzade, “Cosmological Singularities in Conformal Weyl Gravity”, The European Physical Journal C, 79, 923, 2019. <a href="https://doi.org/10.1140/epjc/s10052-019-7446-4" target="_blank" rel="noopener">https://doi.org/10.1140/epjc/s10052-019-7446-4</a></li>
+            <li>Michael S. Morris and Kip S. Thorne, “Wormholes in Spacetime and Their Use for Interstellar Travel: A Tool for Teaching General Relativity”, American Journal of Physics, 56, 395–412, 1988. <a href="https://doi.org/10.1119/1.15620" target="_blank" rel="noopener">https://doi.org/10.1119/1.15620</a></li></ol>
+        </div>
+      </details>
+
       <details id="bayram-tekin-seminer" class="academic-accordion" data-aos="fade-up" aria-labelledby="bayram-tekin-seminer-title">
         <summary id="bayram-tekin-seminer-title" class="academic-accordion__summary"><span class="academic-accordion__title">Where Does Energy Live on a Manifold?</span></summary>
         <div class="academic-accordion__content text-block" data-aos="fade-up">

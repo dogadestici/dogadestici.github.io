@@ -219,6 +219,634 @@
         </div>
       </details>
 
+      <details id="yaghoub-heydarzade-seminer" class="academic-accordion" data-aos="fade-up" aria-labelledby="yaghoub-heydarzade-seminer-title">
+        <summary id="yaghoub-heydarzade-seminer-title" class="academic-accordion__summary"><span class="academic-accordion__title">Geometri, Kütleçekimi ve Kozmoloji</span></summary>
+        <div class="academic-accordion__content text-block seminar-notes" data-aos="fade-up">
+          <p><strong>Yaghoub Heydarzade | Ankara Üniversitesi, Pop Fizik Seminerleri | 5 Kasım 2026</strong></p><p><em>Geometry, Gravity, and Cosmology: Exact Solutions and Modified Theories of Gravity</em></p>
+          <p>Genel görelilikle birlikte uzay ve zaman, fiziksel olayların üzerinde gerçekleştiği sabit bir arka plan olmaktan çıktı. Uzay-zamanın kendisi de dinamik bir yapı hâline geldi. Madde ve enerji uzay-zamanın geometrisini etkilerken ortaya çıkan geometri, madde ve ışığın hareketini belirlemeye başladı.</p>
+          <p>Bu durum fiziksel olduğu kadar matematiksel olarak da ilginç bir problem ortaya çıkarıyor. Bir tarafta maddeyi ve enerjiyi temsil eden tensörler, diğer tarafta ise metrikten ve eğrilikten oluşan geometrik yapılar bulunuyor. Einstein denklemleri bu iki taraf arasında bir ilişki kuruyor. Peki bu ilişkiyi değiştirdiğimizde ne oluyor? Farklı alan denklemleri, bildiğimiz kara deliklerden ya da standart kozmolojik modellerden farklı geometrilere izin veriyor mu?</p>
+          <p>Yaghoub Heydarzade’nin seminerinde ele alınan konuların önemli bir kısmı bu sorular etrafında şekilleniyordu. Kozmolojik modeller, değiştirilmiş kütleçekimi teorileri, kara delikler ve solucan delikleri ilk bakışta birbirinden ayrı başlıklar gibi görünse de hepsinde benzer bir yöntemle karşılaşıyoruz. Önce uzay-zamanın sahip olduğu simetriler belirleniyor, ardından bu simetrilerle uyumlu alan denklemleri ve çözümler inceleniyor.</p>
+          <p>Bu yazı, seminerde aldığım notların ilgili çalışmalarla genişletilmiş hâlidir. Seminerin birebir dökümü değildir.</p>
+          <h4>1. Madde ile geometri arasındaki ilişki</h4>
+          <p>Genel göreliliğin temelinde Einstein alan denklemleri bulunur:</p>
+          <div class="seminar-equation">\[
+G_{\mu\nu}+\Lambda g_{\mu\nu}
+=
+\frac{8\pi G}{c^4}T_{\mu\nu}.
+\]</div>
+          <p>Bu denklemin sol tarafında uzay-zamanın geometrisine ilişkin terimler, sağ tarafında ise madde ve enerjinin dağılımını temsil eden enerji-momentum tensörü bulunur.</p>
+          <p>Einstein tensörü</p>
+          <div class="seminar-equation">\[
+G_{\mu\nu}
+=
+R_{\mu\nu}-\frac12 Rg_{\mu\nu}
+\]</div>
+          <p>şeklinde tanımlanır. Buradaki \(R_{\mu\nu}\) Ricci tensörü, \(R\) ise Ricci skaleridir. Her ikisi de metrikten ve metrikle ilişkili bağlantıdan elde edilen eğrilik bilgilerini içerir.</p>
+          <p>Denkleme matematiksel olarak baktığımızda, metrik tensörünün bilinmeyen olduğu doğrusal olmayan bir diferansiyel denklem sistemiyle karşılaşırız. Madde dağılımını ve uygun başlangıç ya da sınır koşullarını belirlediğimizde, bu denklemleri sağlayan geometrileri ararız.</p>
+          <p>Ancak metrik elde edildikten sonra problem bitmez. Bu geometrinin içinde parçacıkların ve ışığın nasıl hareket ettiği de incelenmelidir. Serbest bir parçacığın hareketi jeodezik denklemiyle belirlenir:</p>
+          <div class="seminar-equation">\[
+\frac{d^2x^\mu}{d\tau^2}
++
+\Gamma^\mu_{\alpha\beta}
+\frac{dx^\alpha}{d\tau}
+\frac{dx^\beta}{d\tau}
+=0.
+\]</div>
+          <p>Böylece madde ile geometri arasında iki yönlü bir ilişki ortaya çıkar. Madde ve enerji alan denklemlerinin kaynağını oluşturur. Alan denklemlerinden elde edilen geometri ise parçacıkların hareketini belirler.</p>
+          <p>Buradaki önemli noktalardan biri, eğriliğin her zaman doğrudan yerel madde yoğunluğuna karşılık gelmemesidir. Örneğin bir kara deliğin vakum bölgesinde</p>
+          <div class="seminar-equation">\[
+T_{\mu\nu}=0
+\]</div>
+          <p>olmasına rağmen Riemann eğrilik tensörü sıfır olmak zorunda değildir. Dolayısıyla “maddenin bulunmadığı bir bölge” ile “düz bir uzay-zaman” aynı anlama gelmez.</p>
+          <h4>2. Evrenin geometrisini nasıl seçiyoruz?</h4>
+          <p>Genel göreliliği evrenin tamamına uygulamak istediğimizde ilk problem, evrenin geometrisi için nasıl bir başlangıç noktası seçeceğimizdir.</p>
+          <p>Her yıldızı, galaksiyi ve galaksi kümesini ayrı ayrı hesaba katan bir model hem oldukça karmaşık olur hem de evrenin büyük ölçekli davranışını anlamayı zorlaştırır. Bunun yerine yeterince büyük ölçeklerde ortalama bir betimleme kullanılır.</p>
+          <p>Standart kozmolojide bu betimleme iki temel varsayıma dayanır:</p>
+          <ul><li>Evren büyük ölçeklerde homojendir.</li><li>Evren büyük ölçeklerde izotropiktir.</li></ul>
+          <p>Homojenlik, farklı uzaysal noktalardaki fiziksel özelliklerin aynı olmasıdır. İzotropi ise belirli bir noktadan bakıldığında uzaysal yönler arasında ayrıcalıklı bir yön bulunmamasıdır.</p>
+          <p>Bu iki kavramı birbirinden ayırmak önemli. Örneğin her noktada aynı büyüklükte ve aynı yönde bir vektör alanının bulunduğu bir uzay düşünebiliriz. Bu yapı uzaysal olarak homojen olabilir. Fakat vektörler belirli bir yön seçtiği için izotropik değildir.</p>
+          <p>Matematiksel açıdan bu varsayımlar, uzaysal kesitlerin simetri özelliklerini sınırlar. Fiziksel açıdan ise evrenin büyük ölçekli ortalama davranışını incelemek için kullanılan bir yaklaşım oluşturur.</p>
+          <p>Bu özellikleri taşıyan kozmolojik geometriler, Friedmann–Lemaître–Robertson–Walker yani FLRW metriği ile ifade edilir.</p>
+          <h4>3. FLRW metriği ve ölçek faktörü</h4>
+          <p>FLRW metriği, \(c=1\) birimlerinde,</p>
+          <div class="seminar-equation">\[
+ds^2
+=
+-dt^2
++
+a^2(t)
+\left[
+\frac{dr^2}{1-kr^2}
++
+r^2(d\theta^2+\sin^2\theta\,d\phi^2)
+\right]
+\]</div>
+          <p>şeklinde yazılır.</p>
+          <p>Buradaki \(a(t)\), evrenin ölçek faktörüdür. Zamana bağlı olması, uzaysal uzaklıkların zaman içinde değişmesine karşılık gelir.</p>
+          <p>Komoving koordinatlarda sabit konumlara sahip iki gözlemci düşünelim. Bu gözlemciler arasındaki fiziksel uzaklık, ölçek faktörüyle orantılı olarak değişir:</p>
+          <div class="seminar-equation">\[
+d_{\text{fiziksel}}(t)
+=
+a(t)d_{\text{komoving}}.
+\]</div>
+          <p>Dolayısıyla \(a(t)\) artıyorsa bu iki gözlemci arasındaki fiziksel uzaklık da artar.</p>
+          <p>Metrikteki \(k\) parametresi ise sabit zamanlı uzaysal kesitlerin eğriliğiyle ilişkilidir:</p>
+          <div class="seminar-equation">\[
+k=
+\begin{cases}
++1, &amp; \text{pozitif eğrilik},\\
+0, &amp; \text{sıfır eğrilik},\\
+-1, &amp; \text{negatif eğrilik}.
+\end{cases}
+\]</div>
+          <p>Burada eğrilik ile topolojinin aynı kavram olmadığını da belirtmek gerekiyor. Eğrilik, geometrinin yerel özellikleriyle ilgilidir. Topoloji ise uzayın küresel yapısına ilişkin farklı bir bilgi taşır. Aynı yerel eğrilik özelliklerine sahip uzayların küresel topolojileri farklı olabilir.</p>
+          <p>Evrenin genişleme hızı, Hubble parametresiyle ifade edilir:</p>
+          <div class="seminar-equation">\[
+H(t)=\frac{\dot a(t)}{a(t)}.
+\]</div>
+          <p>Burada</p>
+          <div class="seminar-equation">\[
+H&gt;0
+\]</div>
+          <p>genişlemeye,</p>
+          <div class="seminar-equation">\[
+H&lt;0
+\]</div>
+          <p>ise büzülmeye karşılık gelir.</p>
+          <p>Genişlemenin hızlanıp hızlanmadığını anlamak içinse ikinci türeve bakmamız gerekir. Eğer</p>
+          <div class="seminar-equation">\[
+\ddot a&gt;0
+\]</div>
+          <p>ise genişleme ivmelenmektedir.</p>
+          <p>Bu ayrım önemli, çünkü genişleyen bir evrenin genişleme hızı azalıyor da olabilir. Bir modelin genişliyor olması, tek başına hızlanan genişleme gösterdiği anlamına gelmez.</p>
+          <h4>4. Friedmann denklemleri</h4>
+          <p>FLRW metriği Einstein denklemlerine yerleştirildiğinde, evrenin ölçek faktörünü madde ve enerji içeriğine bağlayan Friedmann denklemleri elde edilir.</p>
+          <p>İlk Friedmann denklemi</p>
+          <div class="seminar-equation">\[
+H^2
+=
+\frac{8\pi G}{3}\rho
+-
+\frac{k}{a^2}
++
+\frac{\Lambda}{3}
+\]</div>
+          <p>şeklindedir.</p>
+          <p>İkinci denklem ise</p>
+          <div class="seminar-equation">\[
+\frac{\ddot a}{a}
+=
+-\frac{4\pi G}{3}(\rho+3p)
++
+\frac{\Lambda}{3}
+\]</div>
+          <p>olarak yazılır.</p>
+          <p>Burada \(\rho\) enerji yoğunluğu, \(p\) basınç ve \(\Lambda\) kozmolojik sabittir.</p>
+          <p>İkinci denklemden görüldüğü üzere, genel görelilikte kozmolojik evrime yalnızca enerji yoğunluğu değil, basınç da katkıda bulunur. Bu durum Newtoncu sezgiden biraz farklıdır. Çünkü genel görelilikte basınç, enerji-momentum tensörünün bir parçasıdır ve dolayısıyla uzay-zaman geometrisini etkiler.</p>
+          <p>Kozmolojik sabiti ayrı tuttuğumuzda, \(\Lambda=0\) için</p>
+          <div class="seminar-equation">\[
+\ddot a&gt;0
+\]</div>
+          <p>olmasının koşulu</p>
+          <div class="seminar-equation">\[
+\rho+3p&lt;0
+\]</div>
+          <p>şeklindedir.</p>
+          <p>Basınç ile enerji yoğunluğu arasında</p>
+          <div class="seminar-equation">\[
+p=w\rho
+\]</div>
+          <p>bağıntısı olduğunu varsayalım. Burada \(w\) durum denklemi parametresidir. Eğer \(\rho&gt;0\) ise hızlanan genişleme için</p>
+          <div class="seminar-equation">\[
+w&lt;-\frac13
+\]</div>
+          <p>gerektiği görülür.</p>
+          <p>Bu hesap, yeterince negatif bir basıncın kozmolojik genişmenin ivmelenmesiyle ilişkili olabileceğini gösterir. Karanlık enerji ve değiştirilmiş kütleçekimi tartışmalarının önemli bir kısmı da bu noktada ortaya çıkar.</p>
+          <h4>5. Karanlık enerji ve değiştirilmiş kütleçekimi</h4>
+          <p>Evrenin hızlanan genişlemesini açıklamak için farklı yaklaşımlar bulunuyor. Bunlardan biri, Einstein denklemlerini koruyup evrenin içeriğine uygun özelliklere sahip yeni bir enerji bileşeni eklemektir.</p>
+          <p>Standart kozmolojik modelde bu rolün en basit karşılığı kozmolojik sabittir. Kozmolojik sabit etkin bir akışkan gibi yazıldığında basınç ve enerji yoğunluğu arasında</p>
+          <div class="seminar-equation">\[
+p_\Lambda=-\rho_\Lambda
+\]</div>
+          <p>ilişkisi bulunur.</p>
+          <p>Başka bir yaklaşım ise kütleçekiminin büyük ölçeklerde Einstein teorisinin öngördüğünden farklı davranıp davranamayacağını araştırmaktır. Bu durumda yeni bir madde bileşeni eklemek yerine, alan denklemlerinin geometrik tarafı değiştirilir.</p>
+          <p>Örneğin standart Einstein–Hilbert eyleminde yer alan Ricci skaleri yerine, eğriliğin daha genel fonksiyonları kullanılabilir. Böylece alan denklemlerinde yeni geometrik terimler ortaya çıkar.</p>
+          <p>Bu yaklaşımlarda temel sorulardan biri şudur:</p>
+          <p>Geometride yapılan bir değişiklik, kozmolojik denklemlerde yeni bir madde ya da enerji bileşeni varmış gibi görünebilir mi?</p>
+          <p>Bazı koşullar altında bu sorunun cevabı evettir. Fakat burada kullanılan “yeni bileşen” ifadesi fiziksel bir maddenin keşfedildiği anlamına gelmez. Geometrik terimler, denklemler yeniden düzenlenerek etkin bir enerji yoğunluğu ve etkin basınç cinsinden yazılabilir.</p>
+          <p>Bu ayrım, seminerde ele alınan geometrik akışkan fikrini anlamak açısından önemli.</p>
+          <h4>6. Kusursuz akışkan ne demek?</h4>
+          <p>Kozmolojide madde içeriğini temsil etmek için sıklıkla kusursuz akışkan modeli kullanılır. Bu modelin enerji-momentum tensörü</p>
+          <div class="seminar-equation">\[
+T_{\mu\nu}
+=
+(\rho+p)u_\mu u_\nu
++
+pg_{\mu\nu}
+\]</div>
+          <p>şeklindedir.</p>
+          <p>Burada \(u^\mu\) akışkanın dört-hızını, \(\rho\) enerji yoğunluğunu ve \(p\) basıncı gösterir.</p>
+          <p>Akışkanla birlikte hareket eden bir gözlemcinin yerel çerçevesinde karma indisli enerji-momentum tensörü</p>
+          <div class="seminar-equation">\[
+T^{\hat\mu}{}_{\hat\nu}
+=
+\operatorname{diag}(-\rho,p,p,p)
+\]</div>
+          <p>biçimindedir.</p>
+          <p>Buradaki üç uzaysal basınç bileşeninin eşit olması, akışkanın izotropik olduğunu gösterir. Radyal ve teğetsel yönler arasında bir basınç farkı bulunmaz.</p>
+          <p>“Kusursuz” sözcüğü ise burada gündelik anlamda kullanılmıyor. Bu modelde viskozite ve ısı akısı gibi katkılar bulunmadığını ifade ediyor.</p>
+          <p>Kozmolojideki ilginç nokta, bu tensör biçiminin yalnızca belirli bir madde modelinden gelmemesidir. FLRW simetrileri, uygun iki indisli tensörlerin zaten bu yapıda olmasını gerektirir.</p>
+          <h4>7. Simetri bir tensörün biçimini nasıl belirler?</h4>
+          <p>Genel bir simetrik iki indisli tensör, dört boyutta on bağımsız bileşene sahip olabilir. Ancak uzay-zamanın simetrileri bu bileşenlerin birbirinden bağımsız kalmasına izin vermez.</p>
+          <p>FLRW geometrisinde, akışkanla birlikte hareket eden bir gözlemcinin yerel çerçevesini ele alalım.</p>
+          <p>İzotropi nedeniyle belirli bir uzaysal yön seçilemez. Eğer zaman-uzay bileşenleri sıfırdan farklı olsaydı, bu bileşenler uzayda belirli bir yön tanımlayabilirdi. Aynı şekilde üç uzaysal köşegen bileşeninin farklı olması da yönler arasında bir ayrım oluştururdu.</p>
+          <p>Bu nedenle simetriyle uyumlu bir tensör</p>
+          <div class="seminar-equation">\[
+X_{\hat\mu\hat\nu}
+=
+\begin{pmatrix}
+D(t)&amp;0&amp;0&amp;0\\
+0&amp;C(t)&amp;0&amp;0\\
+0&amp;0&amp;C(t)&amp;0\\
+0&amp;0&amp;0&amp;C(t)
+\end{pmatrix}
+\]</div>
+          <p>biçiminde olmak zorundadır.</p>
+          <p>Bu ifadeyi koordinatlardan daha bağımsız bir biçimde yazarsak</p>
+          <div class="seminar-equation">\[
+X_{\mu\nu}
+=
+A(t)g_{\mu\nu}
++
+B(t)u_\mu u_\nu
+\]</div>
+          <p>elde edilir.</p>
+          <p>Şimdi bunu kusursuz akışkan tensörüyle karşılaştıralım:</p>
+          <div class="seminar-equation">\[
+T_{\mu\nu}
+=
+pg_{\mu\nu}
++
+(\rho+p)u_\mu u_\nu.
+\]</div>
+          <p>İki ifadenin aynı tensörel yapıya sahip olduğu görülür.</p>
+          <p>Burada matematiksel olarak önemli olan nokta şu: Bir denklemi çözmeden önce bile simetri yardımıyla çözümde ortaya çıkabilecek tensörlerin biçimini sınırlandırabiliyoruz. Başlangıçta on bağımsız bileşenli görünen bir problem, simetriler kullanıldığında zamana bağlı iki fonksiyonla ifade edilebilir hâle geliyor.</p>
+          <p>Bu tür sonuçlar genel görelilikte yalnızca hesapları kısaltmak için kullanılmaz. Aynı zamanda belirli bir geometrinin hangi fiziksel kaynaklarla uyumlu olabileceğine ilişkin bilgi verir.</p>
+          <h4>8. FLRW geometrisinde etkin kusursuz akışkan</h4>
+          <p>Metin Gürses ve Yaghoub Heydarzade’nin FLRW-Cosmology in Generic Gravity Theories çalışması, bu simetri fikrini daha genel kütleçekimi teorilerine uygular.</p>
+          <p>Çalışmada, eğrilik tensöründen ve onun türevlerinden oluşturulan geniş bir metrik kütleçekimi teorileri sınıfı ele alınır. FLRW geometrisi üzerinde alan denklemlerinin etkin kusursuz akışkan biçimine indirgenebildiği gösterilir. Lovelock ve \(F(R,\mathcal G)\) teorileri de incelenen örnekler arasındadır.</p>
+          <p>Bu sonucu şematik olarak görmek için değiştirilmiş alan denklemini</p>
+          <div class="seminar-equation">\[
+G_{\mu\nu}
++
+\Lambda g_{\mu\nu}
++
+\mathcal E_{\mu\nu}
+=
+\kappa T_{\mu\nu}
+\]</div>
+          <p>şeklinde yazalım. Burada \(\mathcal E_{\mu\nu}\), standart Einstein denklemine eklenen geometrik katkıları temsil ediyor.</p>
+          <p>Bu terimi sağ tarafa taşıdığımızda</p>
+          <div class="seminar-equation">\[
+G_{\mu\nu}
++
+\Lambda g_{\mu\nu}
+=
+\kappa
+\left(
+T_{\mu\nu}
++
+T_{\mu\nu}^{\text{geom}}
+\right)
+\]</div>
+          <p>elde ederiz. Burada</p>
+          <div class="seminar-equation">\[
+T_{\mu\nu}^{\text{geom}}
+=
+-\frac{1}{\kappa}\mathcal E_{\mu\nu}.
+\]</div>
+          <p>FLRW simetrisi altında bu geometrik katkı da</p>
+          <div class="seminar-equation">\[
+T_{\mu\nu}^{\text{geom}}
+=
+(\rho_{\text{geom}}+p_{\text{geom}})u_\mu u_\nu
++
+p_{\text{geom}}g_{\mu\nu}
+\]</div>
+          <p>biçiminde ifade edilebilir.</p>
+          <p>Böylece geometriye eklenen terimler, Friedmann denklemlerinde etkin bir enerji yoğunluğu ve basınç aracılığıyla temsil edilir.</p>
+          <p>Buradaki “etkin” sözcüğü önemli. Geometrik terimlerin akışkan biçiminde yazılabilmesi, bunların mutlaka bağımsız bir fiziksel akışkandan kaynaklandığı anlamına gelmez. Aynı tensör yapısı, farklı fiziksel ve geometrik kaynaklardan ortaya çıkabilir.</p>
+          <h4>9. Evrensellik neyi söylüyor, neyi söylemiyor?</h4>
+          <p>FLRW simetrisinin farklı kütleçekimi teorilerinde ortak bir tensör biçimine yol açması, teorilerin bütün sonuçlarının aynı olduğu anlamına gelmez.</p>
+          <p>Tensörün genel biçimini</p>
+          <div class="seminar-equation">\[
+X_{\mu\nu}
+=
+A(t)g_{\mu\nu}
++
+B(t)u_\mu u_\nu
+\]</div>
+          <p>olarak belirleyebiliriz. Fakat \(A(t)\) ve \(B(t)\) fonksiyonlarının nasıl hesaplanacağı, seçilen teoriye ve alan denklemlerine bağlıdır.</p>
+          <p>Farklı teoriler:</p>
+          <ul><li>Farklı genişleme tarihleri verebilir.</li><li>Aynı arka plan üzerinde farklı pertürbasyon davranışları gösterebilir.</li><li>Farklı kararlılık koşullarına sahip olabilir.</li><li>Gözlemler açısından farklı sonuçlara ulaşabilir.</li></ul>
+          <p>Dolayısıyla burada evrensel olan, simetrinin izin verdiği tensörel yapıdır. Bu yapı içindeki fonksiyonlar ve fiziksel çözümler teoriye göre değişir.</p>
+          <p>Bu ayrım matematiksel olarak da önemli. Bir nesnenin hangi uzayda bulunduğunu belirlemek, o nesnenin kendisini tamamen belirlemekle aynı şey değildir. Simetri bize tensörün bulunabileceği biçimi söyler. Alan denklemleri ise bu biçim içindeki katsayıları belirler.</p>
+          <p>Gürses ve Heydarzade’nin daha sonraki çalışmalarında bu analiz, uygun simetri koşullarını sağlayan skaler ve vektör alanları içeren teorilere de genişletilir. Ancak ek alanların FLRW simetrileriyle uyumlu olması ayrıca gerekir. Örneğin uzaysal bir yön seçen genel bir vektör alanı izotropiyi bozabilir.</p>
+          <h4>10. \(f(R)\) teorisi üzerinden bir örnek</h4>
+          <p>Değiştirilmiş kütleçekimi teorilerinin en bilinen örneklerinden biri \(f(R)\) teorisidir.</p>
+          <p>Genel görelilikte Einstein–Hilbert eyleminde Ricci skaleri \(R\) bulunur. \(f(R)\) teorilerinde bu terim yerine \(R\)’nin daha genel bir fonksiyonu alınır:</p>
+          <div class="seminar-equation">\[
+S
+=
+\frac{1}{2\kappa}
+\int d^4x\sqrt{-g}\,f(R)
++
+S_{\text{madde}}.
+\]</div>
+          <p>Metriğe göre varyasyon alındığında alan denklemleri</p>
+          <div class="seminar-equation">\[
+f_R R_{\mu\nu}
+-
+\frac12 f g_{\mu\nu}
++
+\left(
+g_{\mu\nu}\Box-\nabla_\mu\nabla_\nu
+\right)f_R
+=
+\kappa T_{\mu\nu}
+\]</div>
+          <p>biçiminde elde edilir. Burada</p>
+          <div class="seminar-equation">\[
+f_R=\frac{df}{dR}.
+\]</div>
+          <p>Eğer</p>
+          <div class="seminar-equation">\[
+f(R)=R
+\]</div>
+          <p>seçilirse</p>
+          <div class="seminar-equation">\[
+f_R=1
+\]</div>
+          <p>olur. Sabitin türevleri sıfır olduğundan ek türev terimleri kaybolur ve Einstein denklemleri geri elde edilir.</p>
+          <p>Daha genel bir \(f(R)\) seçiminde ise eğriliğe bağlı yeni terimler ortaya çıkar. FLRW geometrisinde Ricci skaleri yalnızca zamana bağlıdır:</p>
+          <div class="seminar-equation">\[
+R=R(t).
+\]</div>
+          <p>Dolayısıyla \(f_R\) de zamana bağlıdır. Bu fonksiyondan elde edilen tensörler, FLRW simetrileriyle uyumlu oldukları sürece aynı iki temel tensör üzerinden yazılabilir:</p>
+          <div class="seminar-equation">\[
+g_{\mu\nu}
+\qquad\text{ve}\qquad
+u_\mu u_\nu.
+\]</div>
+          <p>Bu örnek, genel sonucun nasıl çalıştığını görmemizi sağlar. Alan denklemleri karmaşıklaşabilir, fakat simetri bu karmaşık ifadelerin hangi tensör biçimlerine indirgenebileceğini önceden sınırlar.</p>
+          <h4>11. Tam çözümler neden araştırılıyor?</h4>
+          <p>Bir kütleçekimi teorisi için alan denklemlerini yazmak, teorinin nasıl uzay-zamanlara izin verdiğini anlamak için yeterli değildir. Bunun için bu denklemlerin çözümlerini incelememiz gerekir.</p>
+          <p>Bir tam çözüm, seçilen alan denklemlerini ve belirtilen varsayımları analitik olarak sağlayan bir geometri ve varsa ona eşlik eden madde alanlarıdır.</p>
+          <p>Bu süreç çoğu zaman bir simetri varsayımıyla başlar. Örneğin:</p>
+          <ul><li>Evren homojen ve izotropik kabul edilebilir.</li><li>Bir kara delik çevresi statik ve küresel simetrik alınabilir.</li><li>Dönme içeren problemlerde eksenel simetri kullanılabilir.</li></ul>
+          <p>Simetri seçildiğinde metrik bileşenlerinin bağımlı olduğu değişkenler ve alabilecekleri biçimler sınırlandırılır. Böylece alan denklemleri daha yönetilebilir bir sisteme dönüşür.</p>
+          <p>Ancak bir metrik elde etmek, çözümün fiziksel olarak tamamen anlaşıldığı anlamına gelmez. Daha sonra şu sorulara bakılır:</p>
+          <ul><li>Eğrilik tekilliği var mı?</li><li>Ufuk bulunuyor mu?</li><li>Jeodezikler nasıl davranıyor?</li><li>Enerji koşulları sağlanıyor mu?</li><li>Çözüm küçük pertürbasyonlar altında kararlı mı?</li><li>Bilinen teorilere veya bilinen çözümlere uygun limitler veriyor mu?</li></ul>
+          <p>Bu soruların her biri, bulunan metriğin farklı bir özelliğini ortaya çıkarır. Aynı metrik üzerinde hem diferansiyel geometri hem dinamik sistemler hem de fiziksel yorum açısından ayrı problemler çalışılabilir.</p>
+          <h4>12. Kara delikler ve statik küresel simetri</h4>
+          <p>Genel görelilikteki en bilinen tam çözümlerden biri Schwarzschild çözümüdür:</p>
+          <div class="seminar-equation">\[
+ds^2
+=
+-\left(1-\frac{2M}{r}\right)dt^2
++
+\left(1-\frac{2M}{r}\right)^{-1}dr^2
++
+r^2d\Omega^2.
+\]</div>
+          <p>Bu metrik, dönmeyen ve yüksüz küresel simetrik bir cismin vakum dış bölgesini betimler.</p>
+          <p>Daha genel bazı statik ve küresel simetrik çözümler</p>
+          <div class="seminar-equation">\[
+ds^2
+=
+-F(r)dt^2
++
+\frac{dr^2}{F(r)}
++
+r^2d\Omega^2
+\]</div>
+          <p>biçiminde yazılabilir.</p>
+          <p>Bu formdaki bir metrik için \(F(r)\) fonksiyonunun kökleri, uygun koşullar altında ufukların belirlenmesinde rol oynar:</p>
+          <div class="seminar-equation">\[
+F(r)=0.
+\]</div>
+          <p>Schwarzschild durumunda</p>
+          <div class="seminar-equation">\[
+F(r)=1-\frac{2M}{r}
+\]</div>
+          <p>olduğundan</p>
+          <div class="seminar-equation">\[
+r=2M
+\]</div>
+          <p>elde edilir.</p>
+          <p>Fakat tek başına bir koordinat ifadesine bakarak bütün geometrik özellikleri belirleyemeyiz. Özellikle bir noktada metrik bileşenlerinin görünürde sonsuza gitmesi, mutlaka fiziksel bir tekillik bulunduğu anlamına gelmez.</p>
+          <p>Schwarzschild metriğinde \(r=2M\) konumundaki davranış uygun koordinatlarla giderilebilir. Buna karşılık \(r=0\) için eğrilik değişmezleri diverge eder ve burada durum farklıdır.</p>
+          <p>Bu ayrım, genel görelilikte koordinatlara bağlı bir problem ile geometrinin kendisine ait bir problemi ayırmanın neden önemli olduğunu gösterir.</p>
+          <h4>13. Jeodezikler ve etkin potansiyel</h4>
+          <p>Bir kara delik geometrisini anlamak için yalnızca ufukları bulmak yeterli değildir. Işığın ve parçacıkların bu geometride nasıl hareket ettiğini de incelememiz gerekir.</p>
+          <p>Statik ve küresel simetrik bir uzay-zamanda zaman ötelemesi ve dönme simetrileri bulunur. Bu simetrilere karşılık gelen korunmuş büyüklükler enerji ve açısal momentum olarak yorumlanır.</p>
+          <p>Ekvator düzleminde hareket eden bir test parçacığı için radyal hareket</p>
+          <div class="seminar-equation">\[
+\dot r^2+V_{\text{eff}}(r)=E^2
+\]</div>
+          <p>biçiminde yazılabilir. Burada etkin potansiyel</p>
+          <div class="seminar-equation">\[
+V_{\text{eff}}(r)
+=
+F(r)
+\left(
+\varepsilon+\frac{L^2}{r^2}
+\right)
+\]</div>
+          <p>şeklindedir.</p>
+          <div class="seminar-equation">\[
+\varepsilon=
+\begin{cases}
+1, &amp; \text{kütleli parçacık},\\
+0, &amp; \text{ışık benzeri parçacık}.
+\end{cases}
+\]</div>
+          <p>Dairesel bir yörünge için hem radyal hızın sıfır olması hem de etkin potansiyelin durağan bir noktada bulunması gerekir:</p>
+          <div class="seminar-equation">\[
+V_{\text{eff}}(r)=E^2,
+\qquad
+\frac{dV_{\text{eff}}}{dr}=0.
+\]</div>
+          <p>Yörüngenin kararlı olup olmadığı ise bu durağan noktanın çevresindeki davranışa bağlıdır. Etkin potansiyelin yerel minimumu, uygun koşullar altında kararlı bir dairesel yörüngeye karşılık gelir.</p>
+          <p>Farklı kütleçekimi teorilerinde \(F(r)\) değiştiği için etkin potansiyel de değişir. Böylece bir teoride bulunan dairesel yörüngeler başka bir teoride farklı yarıçaplarda ortaya çıkabilir ya da tamamen kaybolabilir.</p>
+          <p>Bu nedenle jeodezikler, farklı uzay-zaman çözümlerinin yalnızca geometrik değil, gözlemsel sonuçlarını karşılaştırmak açısından da önemlidir.</p>
+          <h4>14. Cotton teorisi ve anizotropik madde</h4>
+          <p>Seminerde ele alınan değiştirilmiş kütleçekimi yaklaşımlarından biri Cotton teorisiydi.</p>
+          <p>Cotton tensörü, eğrilikle ilişkili yapılardan türetilen üç indisli bir tensördür. Cotton teorisinde kurulan alan denklemleri, Einstein denklemlerindeki iki indisli yapıdan farklıdır.</p>
+          <p>Serkan Doruk Hazinedar, Yaghoub Heydarzade ve Maryam Ranjbar’ın Nonvacuum Solutions in Cotton Theory çalışmasında, bu teori içinde vakum dışı çözümler incelenir. Çalışmada özellikle anizotropik madde kaynakları ve bunlarla ilişkili kara delik geometrileri ele alınır.</p>
+          <p>Küresel simetrik bir kaynak için enerji-momentum tensörü</p>
+          <div class="seminar-equation">\[
+T^\mu{}_\nu
+=
+\operatorname{diag}
+(-\rho,p_r,p_t,p_t)
+\]</div>
+          <p>biçiminde yazılabilir.</p>
+          <p>Burada \(p_r\) radyal basınç, \(p_t\) ise teğetsel basınçtır. Eğer</p>
+          <div class="seminar-equation">\[
+p_r=p_t
+\]</div>
+          <p>ise basınç izotropiktir. Buna karşılık</p>
+          <div class="seminar-equation">\[
+p_r\neq p_t
+\]</div>
+          <p>olduğunda madde anizotropiktir.</p>
+          <p>Bu fark, yalnızca enerji-momentum tensörünün görünümünü değiştirmez. Alan denklemlerinin çözümlerini ve dolayısıyla metriğin fonksiyonlarını da etkiler. Metrikteki değişiklikler ise ufukların, jeodeziklerin ve eğrilik özelliklerinin değişmesine yol açabilir.</p>
+          <p>Burada ayrıca şu ayrımı korumak gerekiyor: Bir teorinin yeni bir çözüm ailesine izin vermesi, o teorinin gözlemsel olarak doğrulandığı anlamına gelmez. Tam çözümler, öncelikle teorinin matematiksel olarak hangi geometrilere izin verdiğini anlamamızı sağlar.</p>
+          <h4>15. Düzenli kara delikler ve merkez tekilliği</h4>
+          <p>Schwarzschild geometrisinde merkezde ne olduğunu anlamak için eğrilik değişmezlerine bakabiliriz. Bunlardan biri Kretschmann skaleridir:</p>
+          <div class="seminar-equation">\[
+K
+=
+R_{\mu\nu\rho\sigma}R^{\mu\nu\rho\sigma}.
+\]</div>
+          <p>Schwarzschild çözümünde</p>
+          <div class="seminar-equation">\[
+K=\frac{48M^2}{r^6}
+\]</div>
+          <p>elde edilir. Dolayısıyla</p>
+          <div class="seminar-equation">\[
+r\rightarrow 0
+\]</div>
+          <p>iken \(K\) sonsuza gider.</p>
+          <p>Bu büyüklük bir skaler olduğu için diverjansı koordinat değişimiyle ortadan kaldıramayız. Dolayısıyla \(r=0\), \(r=2M\)’deki koordinat davranışından farklıdır.</p>
+          <p>Bazı kara delik modellerinde merkezdeki bu tekilliği ortadan kaldıran geometriler araştırılır. Bunun için metrik fonksiyonu</p>
+          <div class="seminar-equation">\[
+F(r)=1-\frac{2m(r)}{r}
+\]</div>
+          <p>biçiminde yazılabilir.</p>
+          <p>Eğer merkeze yaklaşırken</p>
+          <div class="seminar-equation">\[
+m(r)\sim Cr^3
+\]</div>
+          <p>olursa,</p>
+          <div class="seminar-equation">\[
+F(r)\sim 1-2Cr^2
+\]</div>
+          <p>elde edilir. Bu davranış merkez çevresinde de Sitter benzeri bir geometriye işaret edebilir.</p>
+          <p>Buradaki amaç, uzak bölgelerde kara delik benzeri davranan fakat merkezde eğrilik değişmezleri diverge etmeyen çözümler elde etmektir.</p>
+          <p>Yine de yalnızca \(F(r)\)’nin bu davranışına bakarak bütün uzay-zamanın düzenli olduğunu söyleyemeyiz. Diğer eğrilik değişmezleri, jeodeziklerin uzatılabilirliği ve çözümün küresel özellikleri de incelenmelidir.</p>
+          <p>Bu problem, kara deliklerde tekilliğin ne ölçüde teorinin alan denklemlerine ve madde varsayımlarına bağlı olduğunu anlamak açısından önemlidir.</p>
+          <h4>16. Solucan delikleri ve boğaz geometrisi</h4>
+          <p>Solucan delikleri, uzay-zamanın farklı bölgeleri arasında geometrik bir bağlantı oluşturan çözümler olarak ele alınır.</p>
+          <p>Statik ve küresel simetrik bir solucan deliği için sık kullanılan Morris–Thorne metriği</p>
+          <div class="seminar-equation">\[
+ds^2
+=
+-e^{2\Phi(r)}dt^2
++
+\frac{dr^2}{1-b(r)/r}
++
+r^2d\Omega^2
+\]</div>
+          <p>şeklindedir.</p>
+          <p>Burada \(\Phi(r)\) kırmızıya kayma fonksiyonu, \(b(r)\) ise şekil fonksiyonudur.</p>
+          <p>Solucan deliğinin boğazı \(r=r_0\) için</p>
+          <div class="seminar-equation">\[
+b(r_0)=r_0
+\]</div>
+          <p>koşuluyla belirlenir.</p>
+          <p>Geçilebilir bir boğaz için yalnızca bu eşitlik yeterli değildir. Geometrinin boğaz çevresinde uygun biçimde açılması ve ufuk oluşturan davranışların bulunmaması gibi ek koşullar da gerekir.</p>
+          <p>Morris–Thorne geometrisinde boğaz için kullanılan açılma koşullarından biri</p>
+          <div class="seminar-equation">\[
+b&#x27;(r_0)&lt;1
+\]</div>
+          <p>şeklindedir.</p>
+          <p>Genel görelilikte bu koşullar alan denklemleriyle birlikte incelendiğinde önemli bir sonuç ortaya çıkar. Standart statik ve geçilebilir solucan deliği varsayımları altında, boğazda null enerji koşulu ihlal edilir.</p>
+          <p>Radyal yöndeki null enerji koşulu</p>
+          <div class="seminar-equation">\[
+\rho+p_r\geq 0
+\]</div>
+          <p>iken boğazda</p>
+          <div class="seminar-equation">\[
+\rho+p_r&lt;0
+\]</div>
+          <p>elde edilir.</p>
+          <p>Bu davranış çoğunlukla “egzotik madde” ifadesiyle açıklanır. Burada kastedilen şey, belirli enerji koşullarını sağlamayan bir kaynak davranışıdır.</p>
+          <p>Önemli bir ayrım da şu: Negatif basınç ile negatif enerji yoğunluğu aynı şey değildir. Enerji yoğunluğu pozitif olsa bile radyal basınç yeterince negatif olduğunda</p>
+          <div class="seminar-equation">\[
+\rho+p_r&lt;0
+\]</div>
+          <p>olabilir. Bu nedenle enerji koşulları incelenirken yalnızca \(\rho\)’nun işaretine bakmak yeterli değildir.</p>
+          <h4>17. \(f(R,T)\) teorisinde dinamik solucan delikleri</h4>
+          <p>Değiştirilmiş kütleçekimi teorilerinde madde ile geometri arasındaki ilişki değiştiği için solucan deliği çözümlerinin enerji koşulları da yeniden ele alınabilir.</p>
+          <p>Bu teorilerden biri \(f(R,T)\) kütleçekimidir. Burada eylem hem Ricci skalerine hem de enerji-momentum tensörünün izine bağlıdır:</p>
+          <div class="seminar-equation">\[
+S
+=
+\frac{1}{2\kappa}
+\int d^4x\sqrt{-g}\,f(R,T)
++
+S_{\text{madde}}.
+\]</div>
+          <p>Buradaki</p>
+          <div class="seminar-equation">\[
+T=g^{\mu\nu}T_{\mu\nu}
+\]</div>
+          <p>enerji-momentum tensörünün izidir.</p>
+          <p>Anizotropik bir kaynak için</p>
+          <div class="seminar-equation">\[
+T^\mu{}_\nu
+=
+\operatorname{diag}(-\rho,p_r,p_t,p_t)
+\]</div>
+          <p>olduğundan</p>
+          <div class="seminar-equation">\[
+T=-\rho+p_r+2p_t
+\]</div>
+          <p>elde edilir.</p>
+          <p>Yaghoub Heydarzade ve Maryam Ranjbar’ın Dynamical Wormhole Solutions in \(f(R,T)\) Gravity çalışması, bu çerçevede zamanla değişen solucan deliği çözümlerini inceler. Çalışmada farklı durum denklemleri ve parametre aralıkları kullanılarak boğaz geometrisi ve enerji koşulları değerlendirilir.</p>
+          <p>Dinamik bir solucan deliğinde metrik, statik durumdan farklı olarak zamana bağlı bir ölçek faktörü de içerebilir. Örneğin şematik olarak</p>
+          <div class="seminar-equation">\[
+ds^2
+=
+-e^{2\Phi(t,r)}dt^2
++
+a^2(t)
+\left[
+\frac{dr^2}{1-b(r)/r}
++
+r^2d\Omega^2
+\right]
+\]</div>
+          <p>biçimindeki bir ansatz ele alınabilir.</p>
+          <p>Bu durumda boğazın fiziksel ölçeği zamanla değişebilir ve alan denklemlerine zaman türevlerinden gelen yeni katkılar eklenir. Dolayısıyla statik solucan deliği için yapılan bir enerji koşulu hesabı, dinamik duruma doğrudan taşınamaz.</p>
+          <p>Değiştirilmiş teorilerde ayrıca sıradan madde ile etkin kaynak arasında ayrım yapmak gerekir:</p>
+          <div class="seminar-equation">\[
+G_{\mu\nu}
+=
+\kappa T_{\mu\nu}^{\text{etkin}}.
+\]</div>
+          <p>Etkin tensör, sıradan maddeye ek olarak teoriden gelen geometrik katkıları da içerir. Bu nedenle belirli modellerde sıradan madde enerji koşullarını sağlarken etkin kaynak bu koşulları ihlal edebilir.</p>
+          <p>Bu tür bir çözüm, solucan deliklerinin gözlemlendiği anlamına gelmez. Aynı zamanda bir çözümün varlığı, kararlılığını da otomatik olarak göstermez. Bunlar ayrıca incelenmesi gereken problemlerdir.</p>
+          <h4>18. Kozmolojik tekillikler ve alternatif başlangıç modelleri</h4>
+          <p>Standart kozmolojik çözümlerin bazılarında geçmişe gidildiğinde ölçek faktörü sıfıra yaklaşır:</p>
+          <div class="seminar-equation">\[
+a(t)\rightarrow 0.
+\]</div>
+          <p>Bu sırada enerji yoğunluğu ve eğrilik değişmezleri diverge edebilir. Böyle bir davranış, klasik çözümün geçmişe doğru uzatılması konusunda bir problem olduğunu gösterir.</p>
+          <p>Ancak her kozmolojik modelin aynı başlangıç davranışını göstermesi gerekmez. Alternatif senaryolardan biri sıçramalı evren modelidir.</p>
+          <p>Bu senaryoda evren önce büzülür, sıfır olmayan en küçük bir ölçeğe ulaşır ve ardından genişlemeye başlar. Sıçrama anı \(t=t_b\) için tipik yerel koşullar</p>
+          <div class="seminar-equation">\[
+H(t_b)=0,
+\qquad
+\dot H(t_b)&gt;0
+\]</div>
+          <p>şeklindedir.</p>
+          <p>Bir başka yaklaşımda ise evrenin geçmişte yaklaşık statik bir durumda bulunduğu ve daha sonra genişleme evresine geçtiği düşünülür. Bu modeller emergent universe olarak adlandırılır.</p>
+          <p>Heydarzade’nin konformal Weyl kütleçekimi üzerine çalışması da kozmolojik tekillikler ve Einstein statik evreninin kararlılığı gibi soruları inceler.</p>
+          <p>Burada kararlılık kavramı özellikle önemli. Bir çözüm matematiksel olarak mevcut olabilir, fakat bu çözümün etrafına küçük bir değişiklik eklediğimizde sistem başlangıçtaki davranışından uzaklaşabilir.</p>
+          <p>Örneğin ölçek faktörünü</p>
+          <div class="seminar-equation">\[
+a(t)=a_0(t)+\delta a(t)
+\]</div>
+          <p>şeklinde yazalım. Burada \(a_0(t)\) arka plan çözümü, \(\delta a(t)\) ise küçük bir pertürbasyondur.</p>
+          <p>Alan denklemleri pertürbasyonun birinci mertebesinde incelenerek \(\delta a(t)\)’nin zamanla büyüyüp büyümediğine bakılır. Fakat yalnızca homojen bir ölçek faktörü pertürbasyonunun kararlı olması, bütün uzaysal pertürbasyonların da kararlı olduğunu göstermez.</p>
+          <p>Dolayısıyla tekilliksiz bir çözüm bulmak ile fiziksel olarak uygun ve kararlı bir kozmolojik model elde etmek farklı aşamalardır.</p>
+          <h4>19. Homojen olmayan kozmolojik modeller</h4>
+          <p>FLRW geometrisi büyük ölçekli evren için kullanılan bir ortalama modeldir. Fakat evrende galaksiler, yıldızlar ve kara delikler bulunur. Bu yapıları incelemek istediğimizde tam homojenlik varsayımından uzaklaşmamız gerekir.</p>
+          <p>Örneğin genişleyen bir evrenin içinde merkezî bir kütle düşünelim. Böyle bir durumda geometri hem zamana hem de merkezden olan uzaklığa bağlı olabilir:</p>
+          <div class="seminar-equation">\[
+g_{\mu\nu}=g_{\mu\nu}(t,r).
+\]</div>
+          <p>Bu tür modeller, kozmolojik genişleme ile yerel kütleçekim alanları arasındaki ilişkiyi incelemek için kullanılır.</p>
+          <p>McVittie geometrisi bu problemle ilişkili örneklerden biridir. Genişleyen bir kozmolojik arka plan içinde merkezî bir kütlenin etkisini modellemeye çalışır.</p>
+          <p>Vaidya geometrisi ise farklı bir fiziksel duruma karşılık gelir. Burada null doğrultuda bir ışınım ya da madde akısı içeren zaman bağımlı geometriler incelenir.</p>
+          <p>Genelleştirilmiş bir Vaidya metriği uygun null koordinat seçimiyle</p>
+          <div class="seminar-equation">\[
+ds^2
+=
+-\left(1-\frac{2M(u,r)}{r}\right)du^2
++
+2\,du\,dr
++
+r^2d\Omega^2
+\]</div>
+          <p>biçiminde yazılabilir.</p>
+          <p>Burada \(u\) null koordinattır. \(M(u,r)\) fonksiyonunun hem zamansal hem radyal bağımlılığı bulunabilir.</p>
+          <p>Bu geometrilerde ufuk kavramı da daha dikkatli ele alınır. Özellikle olay ufku ile görünür ufuk aynı kavram değildir. Olay ufku uzay-zamanın bütün gelecekteki nedensel yapısına bağlıdır. Görünür ufuk ise seçilen uzaysal kesitte ışık demetlerinin davranışıyla ilişkili olarak tanımlanır.</p>
+          <p>Gürses ve Heydarzade’nin homojen olmayan kozmolojik modeller üzerine çalışmaları, küresel simetrik çözümler içinde bu tür soruları ele alır. Çalışmalarda farklı kozmolojik limitler ve tekillik davranışları da incelenir.</p>
+          <h4>20. İki FLRW geometrisinin süperpozisyonu</h4>
+          <p>Einstein denklemlerinin önemli özelliklerinden biri doğrusal olmamalarıdır. Bu nedenle iki ayrı çözümü bildiğimizde, bunları doğrudan toplayarak yeni bir çözüm elde etmeyi genel olarak bekleyemeyiz.</p>
+          <p>Örneğin doğrusal bir diferansiyel denklemde \(f_1\) ve \(f_2\) çözümleriyse uygun katsayılarla</p>
+          <div class="seminar-equation">\[
+f=c_1f_1+c_2f_2
+\]</div>
+          <p>ifadesi de çözüm olabilir. Einstein denklemlerinde ise metrik bileşenleri ve türevleri doğrusal olmayan biçimde bir araya geldiği için bu yöntem doğrudan uygulanamaz.</p>
+          <p>Buna rağmen özel çözüm ailelerinde daha genel süperpozisyon yapıları bulunabilir.</p>
+          <p>Metin Gürses, Yaghoub Heydarzade ve Bayram Tekin’in Superposition of FLRW Universes çalışması bu yönde ilginç bir örnek sunuyor. Çalışmada iki farklı FLRW geometrisiyle ilişkili doğrusal olmayan bir yapı elde ediliyor.</p>
+          <p>Bulunan çözüm genel olarak homojen değil. Buna karşılık belirli erken ve geç zaman limitlerinde farklı FLRW geometrilerine yaklaşabiliyor. Böylece iki homojen kozmolojik davranış, arada homojen olmayan bir geometri aracılığıyla ilişkilendiriliyor.</p>
+          <p>Matematiksel olarak ilginç olan nokta, doğrusal olmayan bir denklem sisteminde “süperpozisyon” fikrinin tamamen ortadan kalkmaması, fakat doğrusal sistemlerde alıştığımız biçimden farklı bir yapı kazanmasıdır.</p>
+          <p>Bu çözüm aynı zamanda homojenliğin bütün evrim boyunca korunmasının zorunlu olmadığını da gösterir. Bir çözümün belirli limitleri homojen olabilirken ara bölgesi homojen olmayan bir geometriye sahip olabilir.</p>
+          <h4>21. Simetri, geometri ve fiziksel yorum</h4>
+          <p>Seminerde ele alınan konuların ortak noktalarından biri, simetrilerin alan denklemlerindeki rolüydü.</p>
+          <p>FLRW geometrisinde homojenlik ve izotropi, tensörlerin alabileceği biçimi sınırlandırır. Küresel simetri, kara delik ve solucan deliği metriklerinin daha az sayıda fonksiyonla ifade edilmesini sağlar. Zaman ötelemesi ve dönme simetrileri ise jeodezik hareket için korunmuş büyüklükler verir.</p>
+          <p>Bununla birlikte simetri, fiziksel problemin bütün özelliklerini tek başına belirlemez. Aynı simetriye sahip farklı kütleçekimi teorileri farklı alan denklemleri ve farklı çözümler üretebilir. Bir çözümün bulunması da onun tekillik, enerji koşulları veya kararlılık açısından uygun olduğunu kendiliğinden göstermez.</p>
+          <p>Bu nedenle kütleçekimi teorilerinde süreç çoğu zaman şu şekilde ilerler: Önce bir geometrik yapı ve alan denklemleri belirlenir. Daha sonra bu denklemlerin çözümleri bulunur. Son olarak elde edilen uzay-zamanların fiziksel ve geometrik özellikleri ayrı ayrı incelenir.</p>
+          <p>Kozmolojik modeller, kara delikler ve solucan delikleri arasındaki bağlantı da burada ortaya çıkıyor. Ele alınan sistemler farklı olsa da temel soru değişmiyor:</p>
+          <p>Belirli bir madde içeriği ve belirli alan denklemleri altında, uzay-zaman hangi geometrileri alabilir?</p>
+          <h4>Kaynaklar</h4>
+          <ol><li>Metin Gürses ve Yaghoub Heydarzade, “FLRW-Cosmology in Generic Gravity Theories”, The European Physical Journal C, 80, 1061, 2020. <a href="https://doi.org/10.1140/epjc/s10052-020-08641-0" target="_blank" rel="noopener">https://doi.org/10.1140/epjc/s10052-020-08641-0</a></li>
+            <li>Metin Gürses ve Yaghoub Heydarzade, “FLRW-Cosmology in Scalar-Vector-Tensor Theories of Gravity”. <a href="https://arxiv.org/abs/2602.14808" target="_blank" rel="noopener">https://arxiv.org/abs/2602.14808</a></li>
+            <li>Metin Gürses, Yaghoub Heydarzade ve Bayram Tekin, “Superposition of FLRW Universes”, Journal of Cosmology and Astroparticle Physics, 2020. <a href="https://arxiv.org/abs/2002.00398" target="_blank" rel="noopener">https://arxiv.org/abs/2002.00398</a></li>
+            <li>Metin Gürses ve Yaghoub Heydarzade, “New Classes of Spherically Symmetric, Inhomogeneous Cosmological Models”, Physical Review D, 100, 064048, 2019. <a href="https://doi.org/10.1103/PhysRevD.100.064048" target="_blank" rel="noopener">https://doi.org/10.1103/PhysRevD.100.064048</a></li>
+            <li>Serkan Doruk Hazinedar, Yaghoub Heydarzade ve Maryam Ranjbar, “Nonvacuum Solutions in Cotton Theory”, Physical Review D, 111, 064011, 2025. <a href="https://doi.org/10.1103/PhysRevD.111.064011" target="_blank" rel="noopener">https://doi.org/10.1103/PhysRevD.111.064011</a></li>
+            <li>Yaghoub Heydarzade ve Maryam Ranjbar, “Dynamical Wormhole Solutions in \(f(R,T)\) Gravity”. <a href="https://arxiv.org/abs/2504.17910" target="_blank" rel="noopener">https://arxiv.org/abs/2504.17910</a></li>
+            <li>Yaghoub Heydarzade, “Cosmological Singularities in Conformal Weyl Gravity”, The European Physical Journal C, 79, 923, 2019. <a href="https://doi.org/10.1140/epjc/s10052-019-7446-4" target="_blank" rel="noopener">https://doi.org/10.1140/epjc/s10052-019-7446-4</a></li>
+            <li>Michael S. Morris ve Kip S. Thorne, “Wormholes in Spacetime and Their Use for Interstellar Travel: A Tool for Teaching General Relativity”, American Journal of Physics, 56, 395–412, 1988. <a href="https://doi.org/10.1119/1.15620" target="_blank" rel="noopener">https://doi.org/10.1119/1.15620</a></li></ol>
+        </div>
+      </details>
+
       <details id="bayram-tekin-seminer" class="academic-accordion" data-aos="fade-up" aria-labelledby="bayram-tekin-seminer-title">
         <summary id="bayram-tekin-seminer-title" class="academic-accordion__summary"><span class="academic-accordion__title">Enerji Bir Manifoldun Neresindedir?</span></summary>
         <div class="academic-accordion__content text-block" data-aos="fade-up">

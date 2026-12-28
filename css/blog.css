@@ -15,3 +15,6 @@
   aspect-ratio:25 / 11;
   object-fit:contain;
 }
+
+/* Preserve the entire seminar illustration at every card width. */
+.blog-card img.blog-image-geometry{height:auto;aspect-ratio:25 / 11;object-fit:contain;background:#111a25}
