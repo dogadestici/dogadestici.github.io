@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" role="img" aria-labelledby="title">
+<title id="title">Tutku Üzerine: bir ışığın çevresinde matematik, fizik, müzik ve edebiyat simgeleri</title>
+<defs><radialGradient id="glow" cx="742" cy="212" r="215" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffd98f" stop-opacity=".62"/><stop offset=".35" stop-color="#d9a45b" stop-opacity=".24"/><stop offset="1" stop-color="#d9a45b" stop-opacity="0"/></radialGradient></defs>
+<rect width="1000" height="440" fill="#343434"/>
+<circle cx="742" cy="212" r="215" fill="url(#glow)"/>
+<g fill="none" stroke="#f4f4f4" stroke-opacity=".22" stroke-width="1.4"><ellipse cx="742" cy="212" rx="210" ry="92" transform="rotate(-18 742 212)"/><ellipse cx="742" cy="212" rx="188" ry="112" transform="rotate(34 742 212)"/><ellipse cx="742" cy="212" rx="128" ry="128" transform="rotate(0 742 212)"/></g>
+<path d="M742 130C753.48 187.4 766.6 200.52 824 212C766.6 223.48 753.48 236.6 742 294C730.52 236.6 717.4 223.48 660 212C717.4 200.52 730.52 187.4 742 130Z" fill="#ffe7b8"/>
+<path d="M804 127C806.66 140.3 809.7 143.34 823 146C809.7 148.66 806.66 151.7 804 165C801.34 151.7 798.3 148.66 785 146C798.3 143.34 801.34 140.3 804 127Z" fill="#ffe7b8" opacity=".85"/>
+<path d="M685 256C686.54 263.7 688.3 265.46 696 267C688.3 268.54 686.54 270.3 685 278C683.46 270.3 681.7 268.54 674 267C681.7 265.46 683.46 263.7 685 256Z" fill="#ffe7b8" opacity=".7"/>
+<g fill="#f4f4f4"><circle cx="540" cy="62" r="2.2" opacity=".6"/><circle cx="930" cy="90" r="1.8" opacity=".5"/><circle cx="960" cy="330" r="2.4" opacity=".55"/><circle cx="560" cy="330" r="1.6" opacity=".45"/><circle cx="850" cy="405" r="1.8" opacity=".45"/></g>
+<circle cx="540" cy="261" r="27" fill="#343434" stroke="#e9c58b" stroke-opacity=".55" stroke-width="1.5"/><text x="540" y="273" text-anchor="middle" fill="#f4e4c6" font-family="Georgia,'Times New Roman',serif" font-size="34">∫</text>
+<circle cx="938" cy="140" r="27" fill="#343434" stroke="#e9c58b" stroke-opacity=".55" stroke-width="1.5"/><text x="938" y="151" text-anchor="middle" fill="#f4e4c6" font-family="Georgia,'Times New Roman',serif" font-size="32">ψ</text>
+<circle cx="713" cy="78" r="27" fill="#343434" stroke="#e9c58b" stroke-opacity=".55" stroke-width="1.5"/><g fill="#f4e4c6" stroke="#f4e4c6" stroke-width="2.4"><path d="M706 87V67L724 63V83" fill="none"/><ellipse cx="701" cy="88" rx="6" ry="4.5" stroke="none"/><ellipse cx="719" cy="84" rx="6" ry="4.5" stroke="none"/></g>
+<circle cx="760" cy="343" r="27" fill="#343434" stroke="#e9c58b" stroke-opacity=".55" stroke-width="1.5"/><path d="M760 335C755 330 749 330 744 333V353C749 350 755 350 760 355C765 350 771 350 776 353V333C771 330 765 330 760 335V355" fill="none" stroke="#f4e4c6" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="66" y="66" width="55" height="4" fill="#e9c58b"/>
+<text x="64" y="190" fill="#f4f4f4" font-family="Georgia,'Times New Roman',serif" font-size="112" letter-spacing="-2">Tutku</text><text x="64" y="309" fill="#f4f4f4" font-family="Georgia,'Times New Roman',serif" font-size="112" letter-spacing="-2">Üzerine</text>
+<text x="66" y="386" fill="#e9c58b" font-family="Arial,sans-serif" font-size="25" letter-spacing="4">MERAK · EMEK · HEYECAN</text>
+</svg>
