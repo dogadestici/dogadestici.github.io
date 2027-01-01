@@ -10,9 +10,7 @@
 /* Keep the full text visible on the illustrated article covers. */
 .blog-card img[src$="leiden-public.svg"],
 .blog-card img[src$="bilimler-koyu.svg"],
-.blog-card img[src$="bilimler-koyu-en.svg"],
-.blog-card img[src$="tutku-uzerine.svg"],
-.blog-card img[src$="tutku-uzerine-en.svg"]{
+.blog-card img[src$="bilimler-koyu-en.svg"]{
   height:auto;
   aspect-ratio:25 / 11;
   object-fit:contain;
